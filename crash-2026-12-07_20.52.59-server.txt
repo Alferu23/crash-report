@@ -1,0 +1,896 @@
+---- Minecraft Crash Report ----
+
+// Hi. I'm Connector, and I'm a crashaholic
+=========================
+SINYTRA CONNECTOR IS PRESENT!
+Please verify issues are not caused by Connector before reporting them to mod authors.
+If you're unsure, file a report on Connector's issue tracker found at https://github.com/Sinytra/Connector/issues.
+=========================
+
+// Who set us up the TNT?
+
+Time: 2026-12-07 20:53:00
+Description: Watching Server
+
+java.lang.Error: ServerHangWatchdog detected that a single server tick took 60.00 seconds (should be max 0.05)
+	at com.bobmowzie.mowziesmobs.server.ability.Ability.tick(Ability.java:95) ~[mowziesmobs-1.8.2.jar%23456!/:1.8.2] {re:classloading}
+	at com.bobmowzie.mowziesmobs.server.capability.AbilityCapability$AbilityCapabilityImp.tick(AbilityCapability.java:98) ~[mowziesmobs-1.8.2.jar%23456!/:1.8.2] {re:classloading}
+	at com.bobmowzie.mowziesmobs.server.ServerEventHandler.onLivingTick(ServerEventHandler.java:176) ~[mowziesmobs-1.8.2.jar%23456!/:1.8.2] {re:classloading}
+	at com.bobmowzie.mowziesmobs.server.__ServerEventHandler_onLivingTick_LivingTickEvent.invoke(.dynamic) ~[mowziesmobs-1.8.2.jar%23456!/:1.8.2] {re:classloading,pl:eventbus:B}
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(ASMEventHandler.java:55) ~[eventbus-6.2.33.jar%2352!/:?] {}
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4305/0x00007f0ad0c7f258.invoke(Unknown Source) ~[?:?] {}
+	at net.minecraftforge.eventbus.EventBus.post(EventBus.java:312) ~[eventbus-6.2.33.jar%2352!/:?] {}
+	at net.minecraftforge.eventbus.EventBus.post(EventBus.java:298) ~[eventbus-6.2.33.jar%2352!/:?] {}
+	at net.minecraftforge.common.ForgeHooks.onLivingTick(ForgeHooks.java:265) ~[forge-1.20.1-47.4.29-universal.jar%23532!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.faster_ingredients.ForgeHooksMixin from mod modernfix,pl:mixin:APP:neobackports.mixins.json:ForgeHooksMixin from mod neobackports,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.faster_loot_loading.ForgeHooksMixin from mod modernfix,pl:mixin:APP:connectormod.mixins.json:ForgeHooksMixin from mod connectormod,pl:mixin:APP:connectormod.mixins.json:item.ForgeHooksMixin from mod connectormod,pl:mixin:A}
+	at net.minecraft.world.entity.LivingEntity.m_8119_(LivingEntity.java:2258) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,xf:fml:connectormod:insertInjectionTarget,xf:fml:connectormod:updateItemUseStartTreshold,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,xf:fml:connectormod:insertInjectionTarget,xf:fml:connectormod:updateItemUseStartTreshold,pl:mixin:APP:baguettelib.forge.mixins.json:LivingEntityDeathMixin from mod baguettelib,pl:mixin:APP:spell_engine.mixins.json:effect.LivingEntityStatusEffectSync from mod spell_engine,pl:mixin:APP:scena.mixins.json:common.LivingEntityEquipmentSlotMixin from mod scena,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.forge_cap_retrieval.LivingEntityMixin from mod modernfix,pl:mixin:APP:bagus_lib.mixins.json:LivingEntityMixin from mod bagus_lib,pl:mixin:APP:do_a_barrel_roll.mixins.json:LivingEntityMixin from mod do_a_barrel_roll,pl:mixin:APP:do_a_barrel_roll.mixins.json:roll.entity.LivingEntityMixin from mod do_a_barrel_roll,pl:mixin:APP:curios.mixins.json:MixinLivingEntity from mod curios,pl:mixin:APP:fabric-entity-events-v1.mixins.json:LivingEntityMixin from mod fabric_entity_events_v1,pl:mixin:APP:fabric-entity-events-v1.mixins.json:elytra.LivingEntityMixin from mod fabric_entity_events_v1,pl:mixin:APP:windswept.mixins.json:LivingEntityMixin from mod windswept,pl:mixin:APP:spell_engine.mixins.json:action_impair.LivingEntityActionImpairing from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:effect.LivingEntityEffectRemoval from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:effect.LivingEntityHealthImpacting from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:effect.LivingEntityKnockbackImmunity from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.LivingEntityAccessor from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.LivingEntityEvents from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.LivingEntityImmunityMixin from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.LivingEntityKnockback from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.LivingEntityMovementMixin from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.LivingEntitySummonKillCredit from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:evasion.LivingEntityEvasionMixin from mod spell_engine,pl:mixin:APP:spell_engine-forge.mixins.json:LivingEntityForgeMovementMixin from mod spell_engine,pl:mixin:APP:more-rpg-classes.mixins.json:ControlOwnerMixin from mod more_rpg_classes,pl:mixin:APP:more-rpg-classes.mixins.json:LivingEntityMixin from mod more_rpg_classes,pl:mixin:APP:more-rpg-classes.mixins.json:LivingEntityStealth from mod more_rpg_classes,pl:mixin:APP:puffish_skills.mixins.json:LivingEntityMixin from mod puffish_skills,pl:mixin:APP:bettermobcombat.mixins.json:LivingEntityMixin from mod bettermobcombat,pl:mixin:APP:occupied_villages.mixins.json:LivingEntityCanTargetMixin from mod occupied_villages,pl:mixin:APP:occupied_villages.mixins.json:LivingEntityDamageMixin from mod occupied_villages,pl:mixin:APP:skill_tree_rpgs.mixins.json:LivingEntityConditionalAttributes from mod skill_tree_rpgs,pl:mixin:APP:bettercombat.mixins.json:LivingEntityAccessor from mod bettercombat,pl:mixin:APP:bettercombat.mixins.json:LivingEntityMixin from mod bettercombat,pl:mixin:APP:combatroll.mixins.json:LivingEntityInvulnerable from mod combatroll,pl:mixin:APP:mixins.kaleidoscope_end.json:kaleidoscope_end.LivingEntityMixin from mod kaleidoscope_end,pl:mixin:APP:cold_sweat.mixin.json:MixinLivingLoad from mod cold_sweat,pl:mixin:APP:cold_sweat.mixin.json:MixinPreventFreezing from mod cold_sweat,pl:mixin:APP:phantasm.mixins.json:LivingEntityMixin from mod phantasm,pl:mixin:APP:camping.mixins.json:LivingEntityMixin from mod camping,pl:mixin:APP:rogues.mixins.json:LivingEntityStealth from mod rogues,pl:mixin:APP:bookshelf.common.mixins.json:accessors.entity.AccessorLivingEntity from mod bookshelf,pl:mixin:APP:bookshelf.common.mixins.json:patches.entity.MixinLivingEntity from mod bookshelf,pl:mixin:APP:winteroverhaul.mixins.json:MixinLivingEntity from mod winteroverhaul,pl:mixin:APP:berserker-class-mod.mixins.json:LivingEntityMixin from mod berserker_rpg,pl:mixin:APP:fetzisasiandeco.mixins.json:LivingEntityMixin from mod fetzisasiandeco,pl:mixin:APP:fabric-lifecycle-events-v1.mixins.json:LivingEntityMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:wizards.mixins.json:effect.LivingEntityFrostShield from mod wizards,pl:mixin:APP:wizards.mixins.json:effect.LivingEntityFrozen from mod wizards,pl:mixin:APP:elemental_wizards_rpg.mixins.json:LivingEntityMixin from mod elemental_wizards_rpg,pl:mixin:APP:supplementaries-common.mixins.json:LivingEntityAccessor from mod supplementaries,pl:mixin:APP:supplementaries-common.mixins.json:LivingEntityMixin from mod supplementaries,pl:mixin:APP:supplementaries.mixins.json:LivingEntityMixin from mod supplementaries,pl:mixin:APP:allurement.mixins.json:LivingEntityAccessor from mod allurement,pl:mixin:APP:allurement.mixins.json:LivingEntityMixin from mod allurement,pl:mixin:APP:caverns_and_chasms.mixins.json:entity.LivingEntityAccessor from mod caverns_and_chasms,pl:mixin:APP:caverns_and_chasms.mixins.json:entity.LivingEntityMixin from mod caverns_and_chasms,pl:mixin:APP:azurelib.forge.mixins.json:LivingEntityMixin_AzHitboxDamage from mod azurelib,pl:mixin:APP:bakeries.mixins.json:LivingEntityMixin from mod bakeries,pl:mixin:APP:simplyswords-common.mixins.json:LivingEntityMixin from mod simplyswords,pl:mixin:APP:endermanoverhaul-common.mixins.json:common.LivingEntityMixin from mod endermanoverhaul,pl:mixin:APP:mixins.kaleidoscope_nether.json:kaleidoscope_nether.LivingEntityMixin from mod kaleidoscope_nether,pl:mixin:APP:mixins.kaleidoscope_nether.json:kaleidoscope_nether.StarBlessingMixin from mod kaleidoscope_nether,pl:mixin:APP:mixins.kaleidoscope_nether.json:kaleidoscope_nether.TropicalStriderMixin from mod kaleidoscope_nether,pl:mixin:APP:snowyspirit-common.mixins.json:EntityMixin from mod snowyspirit,pl:mixin:APP:ranged_weapon_api.mixins.json:attribute.LivingEntityMixin from mod ranged_weapon_api,pl:mixin:APP:more-relics.mixins.json:LivingEntityMixin from mod more_relics,pl:mixin:APP:legendary_monsters.mixins.json:LivingEntityMixin from mod legendary_monsters,pl:mixin:APP:new_tenants.mixins.json:LivingEntityAccessor from mod new_tenants,pl:mixin:APP:kaleidoscope_cookery.mixins.json:LivingEntityMixin from mod kaleidoscope_cookery,pl:mixin:APP:mixins.kaleidoscope_chinesefood.json:LivingEntityMixin from mod kaleidoscope_chinesefood,pl:mixin:APP:mixins.kaleidoscope_world_liquor.json:MultiJumpFallDamageMixin from mod kaleidoscope_world_liquor,pl:mixin:APP:mixins.kaleidoscope_world_liquor.json:accessor.LivingEntityAccessor from mod kaleidoscope_world_liquor,pl:mixin:APP:mixins.kaleidoscope_world_liquor.json:LivingEntityMixin from mod kaleidoscope_world_liquor,pl:mixin:APP:mixins.kaleidoscope_world_liquor.json:LivingEntityFrostWalkerMixin from mod kaleidoscope_world_liquor,pl:mixin:APP:create.mixins.json:CustomItemUseEffectsMixin from mod create,pl:mixin:APP:create.mixins.json:LavaSwimmingMixin from mod create,pl:mixin:APP:create.mixins.json:accessor.LivingEntityAccessor from mod create,pl:mixin:APP:spell_power.mixins.json:LivingEntityMixin from mod spell_power,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.world.entity.player.Player.m_8119_(Player.java:241) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:baguettelib.forge.mixins.json:PlayerDeathMixin from mod baguettelib,pl:mixin:APP:spell_engine.mixins.json:entity.PlayerEntityMixin from mod spell_engine,pl:mixin:APP:neobackports.mixins.json:PlayerMixin from mod neobackports,pl:mixin:APP:do_a_barrel_roll.mixins.json:roll.entity.PlayerEntityMixin from mod do_a_barrel_roll,pl:mixin:APP:darkerdepths.mixins.json:PlayerMixin from mod darkerdepths,pl:mixin:APP:fabric-entity-events-v1.mixins.json:PlayerEntityMixin from mod fabric_entity_events_v1,pl:mixin:APP:fabric-entity-events-v1.mixins.json:elytra.PlayerEntityMixin from mod fabric_entity_events_v1,pl:mixin:APP:windswept.mixins.json:PlayerMixin from mod windswept,pl:mixin:APP:spell_engine.mixins.json:action_impair.PlayerEntityActionImpairing from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:arrow.PlayerEntityQuiverMixin from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.PlayerEntityEvents from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.PlayerEntitySpellBatching from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.PlayerEquipmentSetMixin from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.PlayerProtectionEffectMixin from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.PlayerSpellContainerMixin from mod spell_engine,pl:mixin:APP:puffish_skills.mixins.json:PlayerEntityMixin from mod puffish_skills,pl:mixin:APP:shield_api.mixins.json:entity.player.PlayerEntityMixin from mod shield_api,pl:mixin:APP:bettercombat.mixins.json:PlayerEntityAccessor from mod bettercombat,pl:mixin:APP:bettercombat.mixins.json:PlayerEntityMixin from mod bettercombat,pl:mixin:APP:combatroll.mixins.json:PlayerEntityAccessor from mod combatroll,pl:mixin:APP:combatroll.mixins.json:PlayerEntityMixin from mod combatroll,pl:mixin:APP:mixins.kaleidoscope_end.json:kaleidoscope_end.PlayerMixin from mod kaleidoscope_end,pl:mixin:APP:hybrid_aquatic.forge.mixins.json:PlayerEntityMixin from mod hybrid_aquatic,pl:mixin:APP:phantasm.mixins.json:PlayerEntityMixin from mod phantasm,pl:mixin:APP:railways-common.mixins.json:MixinPlayer from mod railways,pl:mixin:APP:carryon.mixins.json:PlayerMixin from mod carryon,pl:mixin:APP:baguettelib.forge.mixins.json:PlayerEquipmentMixin from mod baguettelib,pl:mixin:APP:runes.mixins.json:PlayerEntityMixin from mod runes,pl:mixin:APP:supplementaries-common.mixins.json:PlayerMixin from mod supplementaries,pl:mixin:APP:supplementaries.mixins.json:PlayerProjectileMixin from mod supplementaries,pl:mixin:APP:allurement.mixins.json:PlayerMixin from mod allurement,pl:mixin:APP:caverns_and_chasms.mixins.json:entity.PlayerMixin from mod caverns_and_chasms,pl:mixin:APP:azurelib.forge.mixins.json:PlayerMixin_AzHitboxInteract from mod azurelib,pl:mixin:APP:azurelib.forge.mixins.json:PlayerMixin_AzHitboxPlatforms from mod azurelib,pl:mixin:APP:simplyswords-common.mixins.json:PlayerEntityMixin from mod simplyswords,pl:mixin:APP:legendary_monsters.mixins.json:PlayerRespawnMixin from mod legendary_monsters,pl:mixin:APP:legendary_monsters.mixins.json:PlayerMixin from mod legendary_monsters,pl:mixin:APP:create.mixins.json:PlayerMixin from mod create,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.level.ServerPlayer.m_9240_(ServerPlayer.java:467) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:baguettelib.forge.mixins.json:ServerPlayerDeathMixin from mod baguettelib,pl:mixin:APP:yungsapi.mixins.json:ServerPlayerEntityTickMixin from mod yungsapi,pl:mixin:APP:fabric-entity-events-v1.mixins.json:ServerPlayerEntityMixin from mod fabric_entity_events_v1,pl:mixin:APP:puffish_skills.mixins.json:ServerPlayerEntityMixin from mod puffish_skills,pl:mixin:APP:fabric-screen-handler-api-v1.mixins.json:ServerPlayerEntityMixin from mod fabric_screen_handler_api_v1,pl:mixin:APP:skill_tree_rpgs.mixins.json:ServerPlayerEntityMixin from mod skill_tree_rpgs,pl:mixin:APP:simplyswords-common.mixins.json:ServerPlayerEntityMixin from mod simplyswords,pl:mixin:APP:simplyswords-common.mixins.json:ServerPlayerPityMixin from mod simplyswords,pl:mixin:APP:moonlight-common.mixins.json:ServerPlayerMixin from mod moonlight,pl:mixin:APP:phantasm.mixins.json:ServerPlayerEntityMixin from mod phantasm,pl:mixin:APP:collective_forge.mixins.json:ServerPlayerMixin from mod (unknown),pl:mixin:APP:railways-common.mixins.json:conductor_possession.ServerPlayerMixin from mod railways,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_9933_(ServerGamePacketListenerImpl.java:262) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:fabric-networking-api-v1.mixins.json:ServerPlayNetworkHandlerMixin from mod fabric_networking_api_v1,pl:mixin:APP:tinymultiblocklib.mixins.json:ShutUpWarnsMixin from mod tinymultiblocklib,pl:mixin:APP:modernfix-modernfix.mixins.json:bugfix.forge_vehicle_packets.ServerGamePacketListenerImplMixin from mod modernfix,pl:mixin:APP:darkerdepths.mixins.json:ServerGamePacketListenerImplMixin from mod darkerdepths,pl:mixin:APP:bettercombat.mixins.json:ServerPlayNetworkHandlerMixin from mod bettercombat,pl:mixin:APP:cold_sweat.mixin.json:MixinInventoryOpenServer from mod cold_sweat,pl:mixin:APP:railways.mixins.json:ServerGamePacketListenerImplMixin from mod railways,pl:mixin:APP:baguettelib.forge.mixins.json:PacketHandlerMixin from mod baguettelib,pl:mixin:APP:baguettelib.forge.mixins.json:PlayerAbilitiesPacketMixin from mod baguettelib,pl:mixin:APP:fabric-networking-api-v1.mixins.json:accessor.ServerPlayNetworkHandlerAccessor from mod fabric_networking_api_v1,pl:mixin:APP:supplementaries-common.mixins.json:ServerGamePacketListenerMixin from mod supplementaries,pl:mixin:APP:caverns_and_chasms.mixins.json:ServerGamePacketListenerImplMixin from mod caverns_and_chasms,pl:mixin:APP:azurelib.forge.mixins.json:ServerGamePacketListenerImplMixin_AzHitboxReach from mod azurelib,pl:mixin:APP:azurelib.forge.mixins.json:ServerGamePacketListenerImplMixin_AzHitboxPlatforms from mod azurelib,pl:mixin:APP:simplyswords-common.mixins.json:ServerPlayNetworkHandlerMixin from mod simplyswords,pl:mixin:APP:packetfixer.v1_19_4.forge.mixins.json:v1_19_4_forge.ServerGamePacketListenerImplMixin from mod packetfixer,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.network.Connection.m_129483_(Connection.java:263) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.network.ServerConnectionListener.m_9721_(ServerConnectionListener.java:142) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:classloading,pl:connector_pre_launch:A}
+	at net.minecraft.server.MinecraftServer.m_5703_(MinecraftServer.java:907) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.dedicated.DedicatedServer.m_5703_(DedicatedServer.java:283) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:lithostitched.mixins.json:server.DedicatedServerMixin from mod lithostitched,pl:mixin:APP:blueprint.mixins.json:DedicatedServerMixin from mod blueprint,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.MinecraftServer.m_5705_(MinecraftServer.java:814) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:661) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.MinecraftServer.m_206580_(MinecraftServer.java:251) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.MinecraftServer$$Lambda$37980/0x00007f0ad3839a60.run(Unknown Source) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {re:mixin}
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Server Watchdog
+Suspected Mod: 
+	Mowzie's Mobs (mowziesmobs), Version: 1.8.2
+		Issue tracker URL: https://github.com/BobMowzie/MowziesMobs/issues
+		at TRANSFORMER/mowziesmobs@1.8.2/com.bobmowzie.mowziesmobs.server.ability.Ability.tick(Ability.java:95)
+Stacktrace:
+	at com.bobmowzie.mowziesmobs.server.ability.Ability.tick(Ability.java:95) ~[mowziesmobs-1.8.2.jar%23456!/:1.8.2] {re:classloading}
+	at com.bobmowzie.mowziesmobs.server.capability.AbilityCapability$AbilityCapabilityImp.tick(AbilityCapability.java:98) ~[mowziesmobs-1.8.2.jar%23456!/:1.8.2] {re:classloading}
+	at com.bobmowzie.mowziesmobs.server.ServerEventHandler.onLivingTick(ServerEventHandler.java:176) ~[mowziesmobs-1.8.2.jar%23456!/:1.8.2] {re:classloading}
+	at com.bobmowzie.mowziesmobs.server.__ServerEventHandler_onLivingTick_LivingTickEvent.invoke(.dynamic) ~[mowziesmobs-1.8.2.jar%23456!/:1.8.2] {re:classloading,pl:eventbus:B}
+	at net.minecraftforge.eventbus.ASMEventHandler.invoke(ASMEventHandler.java:55) ~[eventbus-6.2.33.jar%2352!/:?] {}
+	at net.minecraftforge.eventbus.EventBus$$Lambda$4305/0x00007f0ad0c7f258.invoke(Unknown Source) ~[?:?] {}
+	at net.minecraftforge.eventbus.EventBus.post(EventBus.java:312) ~[eventbus-6.2.33.jar%2352!/:?] {}
+	at net.minecraftforge.eventbus.EventBus.post(EventBus.java:298) ~[eventbus-6.2.33.jar%2352!/:?] {}
+	at net.minecraftforge.common.ForgeHooks.onLivingTick(ForgeHooks.java:265) ~[forge-1.20.1-47.4.29-universal.jar%23532!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.faster_ingredients.ForgeHooksMixin from mod modernfix,pl:mixin:APP:neobackports.mixins.json:ForgeHooksMixin from mod neobackports,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.faster_loot_loading.ForgeHooksMixin from mod modernfix,pl:mixin:APP:connectormod.mixins.json:ForgeHooksMixin from mod connectormod,pl:mixin:APP:connectormod.mixins.json:item.ForgeHooksMixin from mod connectormod,pl:mixin:A}
+	at net.minecraft.world.entity.LivingEntity.m_8119_(LivingEntity.java:2258) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,xf:fml:connectormod:insertInjectionTarget,xf:fml:connectormod:updateItemUseStartTreshold,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,xf:fml:connectormod:insertInjectionTarget,xf:fml:connectormod:updateItemUseStartTreshold,pl:mixin:APP:baguettelib.forge.mixins.json:LivingEntityDeathMixin from mod baguettelib,pl:mixin:APP:spell_engine.mixins.json:effect.LivingEntityStatusEffectSync from mod spell_engine,pl:mixin:APP:scena.mixins.json:common.LivingEntityEquipmentSlotMixin from mod scena,pl:mixin:APP:modernfix-modernfix.mixins.json:perf.forge_cap_retrieval.LivingEntityMixin from mod modernfix,pl:mixin:APP:bagus_lib.mixins.json:LivingEntityMixin from mod bagus_lib,pl:mixin:APP:do_a_barrel_roll.mixins.json:LivingEntityMixin from mod do_a_barrel_roll,pl:mixin:APP:do_a_barrel_roll.mixins.json:roll.entity.LivingEntityMixin from mod do_a_barrel_roll,pl:mixin:APP:curios.mixins.json:MixinLivingEntity from mod curios,pl:mixin:APP:fabric-entity-events-v1.mixins.json:LivingEntityMixin from mod fabric_entity_events_v1,pl:mixin:APP:fabric-entity-events-v1.mixins.json:elytra.LivingEntityMixin from mod fabric_entity_events_v1,pl:mixin:APP:windswept.mixins.json:LivingEntityMixin from mod windswept,pl:mixin:APP:spell_engine.mixins.json:action_impair.LivingEntityActionImpairing from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:effect.LivingEntityEffectRemoval from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:effect.LivingEntityHealthImpacting from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:effect.LivingEntityKnockbackImmunity from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.LivingEntityAccessor from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.LivingEntityEvents from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.LivingEntityImmunityMixin from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.LivingEntityKnockback from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.LivingEntityMovementMixin from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.LivingEntitySummonKillCredit from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:evasion.LivingEntityEvasionMixin from mod spell_engine,pl:mixin:APP:spell_engine-forge.mixins.json:LivingEntityForgeMovementMixin from mod spell_engine,pl:mixin:APP:more-rpg-classes.mixins.json:ControlOwnerMixin from mod more_rpg_classes,pl:mixin:APP:more-rpg-classes.mixins.json:LivingEntityMixin from mod more_rpg_classes,pl:mixin:APP:more-rpg-classes.mixins.json:LivingEntityStealth from mod more_rpg_classes,pl:mixin:APP:puffish_skills.mixins.json:LivingEntityMixin from mod puffish_skills,pl:mixin:APP:bettermobcombat.mixins.json:LivingEntityMixin from mod bettermobcombat,pl:mixin:APP:occupied_villages.mixins.json:LivingEntityCanTargetMixin from mod occupied_villages,pl:mixin:APP:occupied_villages.mixins.json:LivingEntityDamageMixin from mod occupied_villages,pl:mixin:APP:skill_tree_rpgs.mixins.json:LivingEntityConditionalAttributes from mod skill_tree_rpgs,pl:mixin:APP:bettercombat.mixins.json:LivingEntityAccessor from mod bettercombat,pl:mixin:APP:bettercombat.mixins.json:LivingEntityMixin from mod bettercombat,pl:mixin:APP:combatroll.mixins.json:LivingEntityInvulnerable from mod combatroll,pl:mixin:APP:mixins.kaleidoscope_end.json:kaleidoscope_end.LivingEntityMixin from mod kaleidoscope_end,pl:mixin:APP:cold_sweat.mixin.json:MixinLivingLoad from mod cold_sweat,pl:mixin:APP:cold_sweat.mixin.json:MixinPreventFreezing from mod cold_sweat,pl:mixin:APP:phantasm.mixins.json:LivingEntityMixin from mod phantasm,pl:mixin:APP:camping.mixins.json:LivingEntityMixin from mod camping,pl:mixin:APP:rogues.mixins.json:LivingEntityStealth from mod rogues,pl:mixin:APP:bookshelf.common.mixins.json:accessors.entity.AccessorLivingEntity from mod bookshelf,pl:mixin:APP:bookshelf.common.mixins.json:patches.entity.MixinLivingEntity from mod bookshelf,pl:mixin:APP:winteroverhaul.mixins.json:MixinLivingEntity from mod winteroverhaul,pl:mixin:APP:berserker-class-mod.mixins.json:LivingEntityMixin from mod berserker_rpg,pl:mixin:APP:fetzisasiandeco.mixins.json:LivingEntityMixin from mod fetzisasiandeco,pl:mixin:APP:fabric-lifecycle-events-v1.mixins.json:LivingEntityMixin from mod fabric_lifecycle_events_v1,pl:mixin:APP:wizards.mixins.json:effect.LivingEntityFrostShield from mod wizards,pl:mixin:APP:wizards.mixins.json:effect.LivingEntityFrozen from mod wizards,pl:mixin:APP:elemental_wizards_rpg.mixins.json:LivingEntityMixin from mod elemental_wizards_rpg,pl:mixin:APP:supplementaries-common.mixins.json:LivingEntityAccessor from mod supplementaries,pl:mixin:APP:supplementaries-common.mixins.json:LivingEntityMixin from mod supplementaries,pl:mixin:APP:supplementaries.mixins.json:LivingEntityMixin from mod supplementaries,pl:mixin:APP:allurement.mixins.json:LivingEntityAccessor from mod allurement,pl:mixin:APP:allurement.mixins.json:LivingEntityMixin from mod allurement,pl:mixin:APP:caverns_and_chasms.mixins.json:entity.LivingEntityAccessor from mod caverns_and_chasms,pl:mixin:APP:caverns_and_chasms.mixins.json:entity.LivingEntityMixin from mod caverns_and_chasms,pl:mixin:APP:azurelib.forge.mixins.json:LivingEntityMixin_AzHitboxDamage from mod azurelib,pl:mixin:APP:bakeries.mixins.json:LivingEntityMixin from mod bakeries,pl:mixin:APP:simplyswords-common.mixins.json:LivingEntityMixin from mod simplyswords,pl:mixin:APP:endermanoverhaul-common.mixins.json:common.LivingEntityMixin from mod endermanoverhaul,pl:mixin:APP:mixins.kaleidoscope_nether.json:kaleidoscope_nether.LivingEntityMixin from mod kaleidoscope_nether,pl:mixin:APP:mixins.kaleidoscope_nether.json:kaleidoscope_nether.StarBlessingMixin from mod kaleidoscope_nether,pl:mixin:APP:mixins.kaleidoscope_nether.json:kaleidoscope_nether.TropicalStriderMixin from mod kaleidoscope_nether,pl:mixin:APP:snowyspirit-common.mixins.json:EntityMixin from mod snowyspirit,pl:mixin:APP:ranged_weapon_api.mixins.json:attribute.LivingEntityMixin from mod ranged_weapon_api,pl:mixin:APP:more-relics.mixins.json:LivingEntityMixin from mod more_relics,pl:mixin:APP:legendary_monsters.mixins.json:LivingEntityMixin from mod legendary_monsters,pl:mixin:APP:new_tenants.mixins.json:LivingEntityAccessor from mod new_tenants,pl:mixin:APP:kaleidoscope_cookery.mixins.json:LivingEntityMixin from mod kaleidoscope_cookery,pl:mixin:APP:mixins.kaleidoscope_chinesefood.json:LivingEntityMixin from mod kaleidoscope_chinesefood,pl:mixin:APP:mixins.kaleidoscope_world_liquor.json:MultiJumpFallDamageMixin from mod kaleidoscope_world_liquor,pl:mixin:APP:mixins.kaleidoscope_world_liquor.json:accessor.LivingEntityAccessor from mod kaleidoscope_world_liquor,pl:mixin:APP:mixins.kaleidoscope_world_liquor.json:LivingEntityMixin from mod kaleidoscope_world_liquor,pl:mixin:APP:mixins.kaleidoscope_world_liquor.json:LivingEntityFrostWalkerMixin from mod kaleidoscope_world_liquor,pl:mixin:APP:create.mixins.json:CustomItemUseEffectsMixin from mod create,pl:mixin:APP:create.mixins.json:LavaSwimmingMixin from mod create,pl:mixin:APP:create.mixins.json:accessor.LivingEntityAccessor from mod create,pl:mixin:APP:spell_power.mixins.json:LivingEntityMixin from mod spell_power,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.world.entity.player.Player.m_8119_(Player.java:241) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:baguettelib.forge.mixins.json:PlayerDeathMixin from mod baguettelib,pl:mixin:APP:spell_engine.mixins.json:entity.PlayerEntityMixin from mod spell_engine,pl:mixin:APP:neobackports.mixins.json:PlayerMixin from mod neobackports,pl:mixin:APP:do_a_barrel_roll.mixins.json:roll.entity.PlayerEntityMixin from mod do_a_barrel_roll,pl:mixin:APP:darkerdepths.mixins.json:PlayerMixin from mod darkerdepths,pl:mixin:APP:fabric-entity-events-v1.mixins.json:PlayerEntityMixin from mod fabric_entity_events_v1,pl:mixin:APP:fabric-entity-events-v1.mixins.json:elytra.PlayerEntityMixin from mod fabric_entity_events_v1,pl:mixin:APP:windswept.mixins.json:PlayerMixin from mod windswept,pl:mixin:APP:spell_engine.mixins.json:action_impair.PlayerEntityActionImpairing from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:arrow.PlayerEntityQuiverMixin from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.PlayerEntityEvents from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.PlayerEntitySpellBatching from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.PlayerEquipmentSetMixin from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.PlayerProtectionEffectMixin from mod spell_engine,pl:mixin:APP:spell_engine.mixins.json:entity.PlayerSpellContainerMixin from mod spell_engine,pl:mixin:APP:puffish_skills.mixins.json:PlayerEntityMixin from mod puffish_skills,pl:mixin:APP:shield_api.mixins.json:entity.player.PlayerEntityMixin from mod shield_api,pl:mixin:APP:bettercombat.mixins.json:PlayerEntityAccessor from mod bettercombat,pl:mixin:APP:bettercombat.mixins.json:PlayerEntityMixin from mod bettercombat,pl:mixin:APP:combatroll.mixins.json:PlayerEntityAccessor from mod combatroll,pl:mixin:APP:combatroll.mixins.json:PlayerEntityMixin from mod combatroll,pl:mixin:APP:mixins.kaleidoscope_end.json:kaleidoscope_end.PlayerMixin from mod kaleidoscope_end,pl:mixin:APP:hybrid_aquatic.forge.mixins.json:PlayerEntityMixin from mod hybrid_aquatic,pl:mixin:APP:phantasm.mixins.json:PlayerEntityMixin from mod phantasm,pl:mixin:APP:railways-common.mixins.json:MixinPlayer from mod railways,pl:mixin:APP:carryon.mixins.json:PlayerMixin from mod carryon,pl:mixin:APP:baguettelib.forge.mixins.json:PlayerEquipmentMixin from mod baguettelib,pl:mixin:APP:runes.mixins.json:PlayerEntityMixin from mod runes,pl:mixin:APP:supplementaries-common.mixins.json:PlayerMixin from mod supplementaries,pl:mixin:APP:supplementaries.mixins.json:PlayerProjectileMixin from mod supplementaries,pl:mixin:APP:allurement.mixins.json:PlayerMixin from mod allurement,pl:mixin:APP:caverns_and_chasms.mixins.json:entity.PlayerMixin from mod caverns_and_chasms,pl:mixin:APP:azurelib.forge.mixins.json:PlayerMixin_AzHitboxInteract from mod azurelib,pl:mixin:APP:azurelib.forge.mixins.json:PlayerMixin_AzHitboxPlatforms from mod azurelib,pl:mixin:APP:simplyswords-common.mixins.json:PlayerEntityMixin from mod simplyswords,pl:mixin:APP:legendary_monsters.mixins.json:PlayerRespawnMixin from mod legendary_monsters,pl:mixin:APP:legendary_monsters.mixins.json:PlayerMixin from mod legendary_monsters,pl:mixin:APP:create.mixins.json:PlayerMixin from mod create,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.level.ServerPlayer.m_9240_(ServerPlayer.java:467) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:baguettelib.forge.mixins.json:ServerPlayerDeathMixin from mod baguettelib,pl:mixin:APP:yungsapi.mixins.json:ServerPlayerEntityTickMixin from mod yungsapi,pl:mixin:APP:fabric-entity-events-v1.mixins.json:ServerPlayerEntityMixin from mod fabric_entity_events_v1,pl:mixin:APP:puffish_skills.mixins.json:ServerPlayerEntityMixin from mod puffish_skills,pl:mixin:APP:fabric-screen-handler-api-v1.mixins.json:ServerPlayerEntityMixin from mod fabric_screen_handler_api_v1,pl:mixin:APP:skill_tree_rpgs.mixins.json:ServerPlayerEntityMixin from mod skill_tree_rpgs,pl:mixin:APP:simplyswords-common.mixins.json:ServerPlayerEntityMixin from mod simplyswords,pl:mixin:APP:simplyswords-common.mixins.json:ServerPlayerPityMixin from mod simplyswords,pl:mixin:APP:moonlight-common.mixins.json:ServerPlayerMixin from mod moonlight,pl:mixin:APP:phantasm.mixins.json:ServerPlayerEntityMixin from mod phantasm,pl:mixin:APP:collective_forge.mixins.json:ServerPlayerMixin from mod (unknown),pl:mixin:APP:railways-common.mixins.json:conductor_possession.ServerPlayerMixin from mod railways,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_9933_(ServerGamePacketListenerImpl.java:262) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:fabric-networking-api-v1.mixins.json:ServerPlayNetworkHandlerMixin from mod fabric_networking_api_v1,pl:mixin:APP:tinymultiblocklib.mixins.json:ShutUpWarnsMixin from mod tinymultiblocklib,pl:mixin:APP:modernfix-modernfix.mixins.json:bugfix.forge_vehicle_packets.ServerGamePacketListenerImplMixin from mod modernfix,pl:mixin:APP:darkerdepths.mixins.json:ServerGamePacketListenerImplMixin from mod darkerdepths,pl:mixin:APP:bettercombat.mixins.json:ServerPlayNetworkHandlerMixin from mod bettercombat,pl:mixin:APP:cold_sweat.mixin.json:MixinInventoryOpenServer from mod cold_sweat,pl:mixin:APP:railways.mixins.json:ServerGamePacketListenerImplMixin from mod railways,pl:mixin:APP:baguettelib.forge.mixins.json:PacketHandlerMixin from mod baguettelib,pl:mixin:APP:baguettelib.forge.mixins.json:PlayerAbilitiesPacketMixin from mod baguettelib,pl:mixin:APP:fabric-networking-api-v1.mixins.json:accessor.ServerPlayNetworkHandlerAccessor from mod fabric_networking_api_v1,pl:mixin:APP:supplementaries-common.mixins.json:ServerGamePacketListenerMixin from mod supplementaries,pl:mixin:APP:caverns_and_chasms.mixins.json:ServerGamePacketListenerImplMixin from mod caverns_and_chasms,pl:mixin:APP:azurelib.forge.mixins.json:ServerGamePacketListenerImplMixin_AzHitboxReach from mod azurelib,pl:mixin:APP:azurelib.forge.mixins.json:ServerGamePacketListenerImplMixin_AzHitboxPlatforms from mod azurelib,pl:mixin:APP:simplyswords-common.mixins.json:ServerPlayNetworkHandlerMixin from mod simplyswords,pl:mixin:APP:packetfixer.v1_19_4.forge.mixins.json:v1_19_4_forge.ServerGamePacketListenerImplMixin from mod packetfixer,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.network.Connection.m_129483_(Connection.java:263) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.network.ServerConnectionListener.m_9721_(ServerConnectionListener.java:142) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:classloading,pl:connector_pre_launch:A}
+	at net.minecraft.server.MinecraftServer.m_5703_(MinecraftServer.java:907) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.dedicated.DedicatedServer.m_5703_(DedicatedServer.java:283) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:lithostitched.mixins.json:server.DedicatedServerMixin from mod lithostitched,pl:mixin:APP:blueprint.mixins.json:DedicatedServerMixin from mod blueprint,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.MinecraftServer.m_5705_(MinecraftServer.java:814) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:661) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:A,pl:connector_pre_launch:A}
+	at net.minecraft.server.MinecraftServer.m_206580_(MinecraftServer.java:251) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:mixin,pl:accesstransformer:B,pl:connector_pre_launch:A,re:computing_frames,pl:accesstransformer:B,pl:connector_pre_launch:A,re:classloading,pl:accesstransformer:B,pl:mixin:A,pl:connector_pre_launch:A}
+-- Thread Dump --
+Details:
+	Threads: "Reference Handler" daemon prio=10 Id=2 RUNNABLE
+	at java.base@17.0.21.1/java.lang.ref.Reference.waitForReferencePendingList(Native Method)
+	at java.base@17.0.21.1/java.lang.ref.Reference.processPendingReferences(Reference.java:253)
+	at java.base@17.0.21.1/java.lang.ref.Reference$ReferenceHandler.run(Reference.java:215)
+
+
+"Finalizer" daemon prio=8 Id=3 WAITING on java.lang.ref.ReferenceQueue$Lock@257203e6
+	at java.base@17.0.21.1/java.lang.Object.wait(Native Method)
+	-  waiting on java.lang.ref.ReferenceQueue$Lock@257203e6
+	at java.base@17.0.21.1/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+	at java.base@17.0.21.1/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:176)
+	at java.base@17.0.21.1/java.lang.ref.Finalizer$FinalizerThread.run(Finalizer.java:172)
+
+
+"Signal Dispatcher" daemon prio=9 Id=4 RUNNABLE
+
+
+"Common-Cleaner" daemon prio=8 Id=11 TIMED_WAITING on java.lang.ref.ReferenceQueue$Lock@2bb5f938
+	at java.base@17.0.21.1/java.lang.Object.wait(Native Method)
+	-  waiting on java.lang.ref.ReferenceQueue$Lock@2bb5f938
+	at java.base@17.0.21.1/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+	at java.base@17.0.21.1/jdk.internal.ref.CleanerImpl.run(CleanerImpl.java:140)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+	at java.base@17.0.21.1/jdk.internal.misc.InnocuousThread.run(InnocuousThread.java:162)
+
+
+"Notification Thread" daemon prio=9 Id=12 RUNNABLE
+
+
+"Thread-1" daemon prio=5 Id=20 TIMED_WAITING
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:376)
+	at TRANSFORMER/modernfix@5.28.9+mc1.20.1/org.embeddedt.modernfix.forge.config.NightConfigWatchThrottler$1$1.iterator(NightConfigWatchThrottler.java:49)
+	at MC-BOOTSTRAP/com.electronwill.nightconfig.core@3.6.4/com.electronwill.nightconfig.core.file.FileWatcher$WatcherThread.run(FileWatcher.java:162)
+
+
+"JNA Cleaner" daemon prio=5 Id=22 WAITING on java.lang.ref.ReferenceQueue$Lock@2f8a6896
+	at java.base@17.0.21.1/java.lang.Object.wait(Native Method)
+	-  waiting on java.lang.ref.ReferenceQueue$Lock@2f8a6896
+	at java.base@17.0.21.1/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+	at java.base@17.0.21.1/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:176)
+	at MC-BOOTSTRAP/com.sun.jna@5.12.1/com.sun.jna.internal.Cleaner$1.run(Cleaner.java:58)
+
+
+"Timer hack thread" daemon prio=5 Id=23 TIMED_WAITING
+	at java.base@17.0.21.1/java.lang.Thread.sleep(Native Method)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.Util$9.run(Util.java:672)
+
+
+"FileSystemWatchService" daemon prio=5 Id=33 RUNNABLE (in native)
+	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService.poll(Native Method)
+	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService$Poller.run(LinuxWatchService.java:314)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"DFU cleaning thread" daemon prio=1 Id=34 TIMED_WAITING
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:376)
+	at TRANSFORMER/modernfix@5.28.9+mc1.20.1/org.embeddedt.modernfix.dfu.DFUBlaster$CleanerThread.run(DFUBlaster.java:61)
+
+
+"FileSystemWatchService" daemon prio=5 Id=36 RUNNABLE (in native)
+	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService.poll(Native Method)
+	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService$Poller.run(LinuxWatchService.java:314)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"FileSystemWatchService" daemon prio=5 Id=38 RUNNABLE (in native)
+	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService.poll(Native Method)
+	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService$Poller.run(LinuxWatchService.java:314)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"FileSystemWatchService" daemon prio=5 Id=39 RUNNABLE (in native)
+	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService.poll(Native Method)
+	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService$Poller.run(LinuxWatchService.java:314)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"FileSystemWatchService" daemon prio=5 Id=40 RUNNABLE (in native)
+	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService.poll(Native Method)
+	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService$Poller.run(LinuxWatchService.java:314)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"ConfigSaver" daemon prio=5 Id=42 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@6a88f303
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@6a88f303
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:506)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3465)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3436)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1630)
+	at java.base@17.0.21.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1062)
+	...
+
+
+"ConfigSaver" daemon prio=5 Id=43 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@5f50b087
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@5f50b087
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:506)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3465)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3436)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1630)
+	at java.base@17.0.21.1/java.util.concurrent.LinkedBlockingQueue.take(LinkedBlockingQueue.java:435)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1062)
+	...
+
+
+"Auto-Sync thread" daemon prio=5 Id=45 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@5b28fe6c
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@5b28fe6c
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1679)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1182)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1062)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1122)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	...
+
+
+"Yggdrasil Key Fetcher" daemon prio=5 Id=59 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@271ae347
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@271ae347
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1679)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1182)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1062)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1122)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	...
+
+
+"Worker-Main-1" daemon prio=4 Id=61 WAITING on java.util.concurrent.ForkJoinPool@aa70c4c
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@aa70c4c
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:1724)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1623)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165)
+
+
+"Worker-Main-2" daemon prio=4 Id=62 TIMED_WAITING on java.util.concurrent.ForkJoinPool@aa70c4c
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@aa70c4c
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkUntil(LockSupport.java:410)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:1726)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1623)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165)
+
+
+"Worker-Main-3" daemon prio=4 Id=63 WAITING on java.util.concurrent.ForkJoinPool@aa70c4c
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@aa70c4c
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:1724)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1623)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165)
+
+
+"Worker-Main-4" daemon prio=4 Id=64 WAITING on java.util.concurrent.ForkJoinPool@aa70c4c
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.ForkJoinPool@aa70c4c
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.awaitWork(ForkJoinPool.java:1724)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1623)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165)
+
+
+"Server thread" prio=8 Id=72 RUNNABLE
+	at TRANSFORMER/mowziesmobs@1.8.2/com.bobmowzie.mowziesmobs.server.ability.Ability.tick(Ability.java:95)
+	at TRANSFORMER/mowziesmobs@1.8.2/com.bobmowzie.mowziesmobs.server.capability.AbilityCapability$AbilityCapabilityImp.tick(AbilityCapability.java:98)
+	at TRANSFORMER/mowziesmobs@1.8.2/com.bobmowzie.mowziesmobs.server.ServerEventHandler.onLivingTick(ServerEventHandler.java:176)
+	at TRANSFORMER/mowziesmobs@1.8.2/com.bobmowzie.mowziesmobs.server.__ServerEventHandler_onLivingTick_LivingTickEvent.invoke(.dynamic)
+	at MC-BOOTSTRAP/net.minecraftforge.eventbus/net.minecraftforge.eventbus.ASMEventHandler.invoke(ASMEventHandler.java:55)
+	at MC-BOOTSTRAP/net.minecraftforge.eventbus/net.minecraftforge.eventbus.EventBus$$Lambda$4305/0x00007f0ad0c7f258.invoke(Unknown Source)
+	at MC-BOOTSTRAP/net.minecraftforge.eventbus/net.minecraftforge.eventbus.EventBus.post(EventBus.java:312)
+	at MC-BOOTSTRAP/net.minecraftforge.eventbus/net.minecraftforge.eventbus.EventBus.post(EventBus.java:298)
+	...
+
+
+"DestroyJavaVM" prio=5 Id=74 RUNNABLE
+
+
+"Server console handler" daemon prio=8 Id=75 RUNNABLE (in native)
+	at java.base@17.0.21.1/java.io.FileInputStream.readBytes(Native Method)
+	at java.base@17.0.21.1/java.io.FileInputStream.read(FileInputStream.java:276)
+	at java.base@17.0.21.1/java.io.BufferedInputStream.read1(BufferedInputStream.java:282)
+	at java.base@17.0.21.1/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
+	-  locked java.io.BufferedInputStream@4c6e0ef0
+	at java.base@17.0.21.1/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:287)
+	at java.base@17.0.21.1/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:330)
+	at java.base@17.0.21.1/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:190)
+	-  locked java.io.InputStreamReader@3c1ecce1
+	at java.base@17.0.21.1/java.io.InputStreamReader.read(InputStreamReader.java:177)
+	...
+
+
+"Netty Epoll Server IO #0" daemon prio=8 Id=76 RUNNABLE (in native)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native Method)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:209)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:202)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWaitNoTimerChange(EpollEventLoop.java:306)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:363)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"FileSystemWatchService" daemon prio=8 Id=77 RUNNABLE (in native)
+	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService.poll(Native Method)
+	at java.base@17.0.21.1/sun.nio.fs.LinuxWatchService$Poller.run(LinuxWatchService.java:314)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"spark-monitoring-thread" daemon prio=5 Id=78 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@ee97242
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@ee97242
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1679)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1182)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1062)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1122)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	...
+
+
+"spark-worker-pool-1-thread-1" daemon prio=8 Id=79 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@1452ab61
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@1452ab61
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:506)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3465)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3436)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1630)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1170)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
+	...
+
+
+"Netty Epoll Server IO #1" daemon prio=8 Id=83 RUNNABLE (in native)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native Method)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:209)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:202)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWaitNoTimerChange(EpollEventLoop.java:306)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:363)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"Immersive Optimization Worker" daemon prio=1 Id=84 TIMED_WAITING
+	at java.base@17.0.21.1/java.lang.Thread.sleep(Native Method)
+	at TRANSFORMER/immersive_optimization@0.3.0/net.conczin.immersive_optimization.TickScheduler$Worker.run(TickScheduler.java:67)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"IO-Worker-5" prio=8 Id=85 RUNNABLE
+	at java.base@17.0.21.1/sun.nio.ch.FileDispatcherImpl.pread0(Native Method)
+	at java.base@17.0.21.1/sun.nio.ch.FileDispatcherImpl.pread(FileDispatcherImpl.java:55)
+	at java.base@17.0.21.1/sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:328)
+	at java.base@17.0.21.1/sun.nio.ch.IOUtil.read(IOUtil.java:296)
+	at java.base@17.0.21.1/sun.nio.ch.IOUtil.read(IOUtil.java:273)
+	at java.base@17.0.21.1/sun.nio.ch.FileChannelImpl.readInternal(FileChannelImpl.java:839)
+	at java.base@17.0.21.1/sun.nio.ch.FileChannelImpl.read(FileChannelImpl.java:824)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.world.level.chunk.storage.RegionFile.m_63645_(RegionFile.java:181)
+	-  locked net.minecraft.world.level.chunk.storage.RegionFile@28f73e95
+	...
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.ThreadPoolExecutor$Worker@55e68127
+
+
+"IO-Worker-8" prio=8 Id=88 TIMED_WAITING on java.util.concurrent.SynchronousQueue$TransferStack@62c496ae
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.SynchronousQueue$TransferStack@62c496ae
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+	at java.base@17.0.21.1/java.util.concurrent.SynchronousQueue$TransferStack.transfer(SynchronousQueue.java:401)
+	at java.base@17.0.21.1/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:903)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1061)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1122)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"Server Watchdog" daemon prio=8 Id=89 RUNNABLE
+	at java.management@17.0.21.1/sun.management.ThreadImpl.dumpThreads0(Native Method)
+	at java.management@17.0.21.1/sun.management.ThreadImpl.dumpAllThreads(ThreadImpl.java:528)
+	at java.management@17.0.21.1/sun.management.ThreadImpl.dumpAllThreads(ThreadImpl.java:516)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.server.dedicated.ServerWatchdog.run(ServerWatchdog.java:41)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"LanServerPinger #1" daemon prio=8 Id=90 TIMED_WAITING
+	at java.base@17.0.21.1/java.lang.Thread.sleep(Native Method)
+	at TRANSFORMER/minecraft@1.20.1/net.minecraft.client.server.LanServerPinger.run(LanServerPinger.java:48)
+
+
+"Fzzy Config File Watcher" prio=8 Id=95 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@277a93d6
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@277a93d6
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1679)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1182)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1062)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1122)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	...
+
+
+"VoiceChatPacketProcessingThread" daemon prio=8 Id=97 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@26f23dfb
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@26f23dfb
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1679)
+	at java.base@17.0.21.1/java.util.concurrent.LinkedBlockingQueue.poll(LinkedBlockingQueue.java:460)
+	at TRANSFORMER/voicechat@1.20.1-2.6.27/de.maxhenkel.voicechat.voice.server.Server$ProcessThread.run(Server.java:274)
+
+
+"VoiceChatServerThread" daemon prio=8 Id=96 RUNNABLE (in native)
+	at java.base@17.0.21.1/sun.nio.ch.DatagramChannelImpl.receive0(Native Method)
+	at java.base@17.0.21.1/sun.nio.ch.DatagramChannelImpl.receiveIntoNativeBuffer(DatagramChannelImpl.java:750)
+	at java.base@17.0.21.1/sun.nio.ch.DatagramChannelImpl.receive(DatagramChannelImpl.java:728)
+	at java.base@17.0.21.1/sun.nio.ch.DatagramChannelImpl.trustedBlockingReceive(DatagramChannelImpl.java:666)
+	at java.base@17.0.21.1/sun.nio.ch.DatagramChannelImpl.blockingReceive(DatagramChannelImpl.java:635)
+	at java.base@17.0.21.1/sun.nio.ch.DatagramSocketAdaptor.receive(DatagramSocketAdaptor.java:240)
+	at java.base@17.0.21.1/java.net.DatagramSocket.receive(DatagramSocket.java:700)
+	at TRANSFORMER/voicechat@1.20.1-2.6.27/de.maxhenkel.voicechat.plugins.impl.VoicechatSocketBase.read(VoicechatSocketBase.java:14)
+	...
+
+	Number of locked synchronizers = 1
+	- java.util.concurrent.locks.ReentrantLock$NonfairSync@37e0bc26
+
+
+"Netty Epoll Server IO #2" daemon prio=8 Id=98 RUNNABLE (in native)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native Method)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:209)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:202)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWaitNoTimerChange(EpollEventLoop.java:306)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:363)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"Netty Epoll Server IO #3" daemon prio=8 Id=99 RUNNABLE (in native)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native Method)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:209)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:202)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWaitNoTimerChange(EpollEventLoop.java:306)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:363)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"Netty Epoll Server IO #4" daemon prio=8 Id=102 RUNNABLE (in native)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native Method)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:209)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:202)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWaitNoTimerChange(EpollEventLoop.java:306)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:363)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"Netty Epoll Server IO #5" daemon prio=8 Id=103 RUNNABLE
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait0(Native Method)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:182)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWait(EpollEventLoop.java:302)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:366)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"Netty Epoll Server IO #6" daemon prio=8 Id=108 RUNNABLE (in native)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native Method)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:209)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:202)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWaitNoTimerChange(EpollEventLoop.java:306)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:363)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"Netty Epoll Server IO #7" daemon prio=8 Id=109 RUNNABLE
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait0(Native Method)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:182)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWait(EpollEventLoop.java:302)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:366)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"Netty Epoll Server IO #8" daemon prio=8 Id=113 RUNNABLE (in native)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native Method)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:209)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:202)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWaitNoTimerChange(EpollEventLoop.java:306)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:363)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"Netty Epoll Server IO #9" daemon prio=8 Id=116 RUNNABLE (in native)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native Method)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:209)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.Native.epollWait(Native.java:202)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.epollWaitNoTimerChange(EpollEventLoop.java:306)
+	at MC-BOOTSTRAP/io.netty.transport.classes.epoll@4.1.82.Final/io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:363)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at MC-BOOTSTRAP/io.netty.common@4.1.82.Final/io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"spark-worker-pool-1-thread-2" daemon prio=8 Id=124 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@1452ab61
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@1452ab61
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:506)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3465)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3436)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1630)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1170)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
+	...
+
+
+"spark-worker-pool-1-thread-3" daemon prio=8 Id=125 WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@1452ab61
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@1452ab61
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.park(LockSupport.java:341)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionNode.block(AbstractQueuedSynchronizer.java:506)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3465)
+	at java.base@17.0.21.1/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3436)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1630)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1170)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
+	...
+
+
+"IO-Worker-10" prio=8 Id=126 TIMED_WAITING on java.util.concurrent.SynchronousQueue$TransferStack@62c496ae
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.SynchronousQueue$TransferStack@62c496ae
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+	at java.base@17.0.21.1/java.util.concurrent.SynchronousQueue$TransferStack.transfer(SynchronousQueue.java:401)
+	at java.base@17.0.21.1/java.util.concurrent.SynchronousQueue.poll(SynchronousQueue.java:903)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1061)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1122)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base@17.0.21.1/java.lang.Thread.run(Thread.java:840)
+
+
+"Async-profiler Timer" daemon prio=5 Id=128 RUNNABLE (in native)
+
+
+"spark-async-sampler-worker-thread" prio=5 Id=129 TIMED_WAITING on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@71573d92
+	at java.base@17.0.21.1/jdk.internal.misc.Unsafe.park(Native Method)
+	-  waiting on java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject@71573d92
+	at java.base@17.0.21.1/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:252)
+	at java.base@17.0.21.1/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1679)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:1182)
+	at java.base@17.0.21.1/java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(ScheduledThreadPoolExecutor.java:899)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.getTask(ThreadPoolExecutor.java:1062)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1122)
+	at java.base@17.0.21.1/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	...
+
+
+
+Stacktrace:
+	at net.minecraft.server.dedicated.ServerWatchdog.run(ServerWatchdog.java:56) ~[server-1.20.1-20230612.114412-srg.jar%23527!/:?] {re:classloading,pl:connector_pre_launch:A}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {re:mixin}
+
+
+-- Performance stats --
+Details:
+	Random tick rate: 3
+	Level stats: ResourceKey[minecraft:dimension / minecraft:overworld]: players: 2, entities: 566,566,363,1764,1764,0,0 [minecraft:item:93,minecraft:zombie:67,minecraft:chest_minecart:42,minecraft:skeleton:38,caverns_and_chasms:rat:36], block_entities: 1532 [minecraft:sculk_sensor:946,minecraft:sculk_catalyst:229,minecraft:sculk_shrieker:117,minecraft:mob_spawner:77,darkerdepths:geyser:61], block_ticks: 351, fluid_ticks: 558, chunk_source: Chunks[S] W: 7094 E: 564,564,363,1765,1765,0,0,
+ResourceKey[minecraft:dimension / minecraft:the_end]: players: 0, entities: 0,0,0,0,0,0,0 [], block_entities: 0 [], block_ticks: 0, fluid_ticks: 0, chunk_source: Chunks[S] W: 0 E: 0,0,0,0,0,0,0,
+ResourceKey[minecraft:dimension / minecraft:the_nether]: players: 0, entities: 0,0,0,0,0,0,0 [], block_entities: 0 [], block_ticks: 0, fluid_ticks: 0, chunk_source: Chunks[S] W: 0 E: 0,0,0,0,0,0,0
+
+-- System Details --
+Details:
+	Minecraft Version: 1.20.1
+	Minecraft Version ID: 1.20.1
+	Operating System: Linux (amd64) version 6.1.0-53-amd64
+	Java Version: 17.0.21.1, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 2020365552 bytes (1926 MiB) / 8480882688 bytes (8088 MiB) up to 17137926144 bytes (16344 MiB)
+	CPUs: 5
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Xeon(R) CPU E5-2699 v3 @ 2.30GHz
+	Identifier: Intel64 Family 6 Model 63 Stepping 2
+	Microarchitecture: Haswell (Server)
+	Frequency (GHz): 2.30
+	Number of physical packages: 2
+	Number of physical CPUs: 36
+	Number of logical CPUs: 72
+	Graphics card #0 name: unknown
+	Graphics card #0 vendor: unknown
+	Graphics card #0 VRAM (MB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: unknown
+	Virtual memory max (MB): 129585.83
+	Virtual memory used (MB): 244654.88
+	Swap memory total (MB): 977.00
+	Swap memory used (MB): 976.84
+	JVM Flags: 4 total; -XX:-UseBASE64Intrinsics -XX:-UseBASE64Intrinsics -Xms128M -XX:MaxRAMPercentage=95.0
+	Server Running: true
+	Player Count: 2 / 20; [ServerPlayer['SunkenSunshine'/446, l='ServerLevel[winterworld]', x=927.55, y=111.00, z=-585.73], ServerPlayer['Greggort'/5233, l='ServerLevel[winterworld]', x=953.18, y=23.00, z=309.60]]
+	Data Packs: vanilla, mod:eternalwinter (incompatible), mod:supermartijn642configlib (incompatible), mod:scena (incompatible), mod:tinymultiblocklib (incompatible), mod:playeranimator (incompatible), mod:betternethermap, mod:fabric_rendering_fluids_v1, mod:fabric_models_v0, mod:creature_catalogue, mod:selling_bin, mod:neobackports, mod:fabric_convention_tags_v1, mod:fabric_command_api_v1, mod:fabric_block_view_api_v2, mod:fabric_command_api_v2, mod:yungsapi, mod:crimsalchemy, mod:bagus_lib, mod:botanypotstiers (incompatible), mod:tiny_config, mod:guardvillagers (incompatible), mod:kaleidoscope_doll, mod:decorative_core, mod:balm, mod:snowrealmagic (incompatible), mod:fabric_screen_api_v1, mod:geysers, mod:cloth_config (incompatible), mod:athena, mod:corpse, mod:handcrafted (incompatible), mod:fabric_game_rule_api_v1, mod:ghost_crews, mod:create_deep_dark, mod:do_a_barrel_roll (incompatible), mod:awcapi (incompatible), mod:supermartijn642corelib, mod:resourcefulconfig (incompatible), mod:darkerdepths (incompatible), mod:mr_tidal_towns, mod:manyideas_core, mod:frosted_friends, mod:curios (incompatible), mod:mr_dungeons_andtaverns (incompatible), mod:fabric_entity_events_v1, mod:mr_limesplatus_ending, mod:libtooltips (incompatible), mod:fabric_rendering_data_attachment_v1, mod:windswept, mod:ghosts (incompatible), mod:darkpaintings (incompatible), mod:mezz_config (incompatible), mod:fabric_client_tags_api_v1, mod:smartbrainlib, mod:fabric_dimensions_v1, mod:kiwi (incompatible), mod:hapi (incompatible), mod:bellsandwhistles, mod:spell_engine, mod:more_rpg_classes, mod:puffish_skills, mod:mowziesmobs, mod:rechiseled, mod:createprismarineautomation, mod:fabric_model_loading_api_v1, mod:lithostitched, mod:fabric_screen_handler_api_v1, mod:fabric_rendering_v1, mod:fabric_renderer_indigo, mod:mobplayeranimator (incompatible), mod:bettermobcombat (incompatible), mod:naturescompass, mod:occupied_villages, mod:botanypots (incompatible), mod:rechiseledcreate, mod:illager_scouts, mod:skill_tree_rpgs, mod:createhorsepower, mod:corpsecurioscompat, mod:shield_api, mod:paladins, mod:manyideas_christmas, mod:fusion, mod:mythicmounts (incompatible), mod:fabric_particles_v1, mod:forge, mod:hunters_return, mod:tectonic, mod:christmasmusicdiscs, mod:create_wrapped, mod:voicechat (incompatible), mod:sound_physics_remastered (incompatible), mod:fabric_api_base, mod:bettercombat (incompatible), mod:combatroll (incompatible), mod:createoreexcavation (incompatible), mod:fabric_block_api_v1, mod:corgilib, mod:fabric_resource_conditions_api_v1, mod:mmr, mod:kotlinforforge (incompatible), mod:flywheel, mod:ponder (incompatible), mod:fabric_item_group_api_v1, mod:hermit_huts, mod:kaleidoscope_end, mod:kaleidoscope_compat, mod:cosmeticcorpsecompat (incompatible), mod:fabric_registry_sync_v0, mod:fabric_recipe_api_v1, mod:fabric_object_builder_api_v1, mod:puzzleslib, mod:cold_sweat (incompatible), mod:fabric_sound_api_v1, mod:immersive_melodies (incompatible), mod:hybrid_aquatic (incompatible), mod:fabric_message_api_v1, mod:cosmeticarmorreworked, mod:armor_model_api, mod:phantasm (incompatible), mod:snowballsfreezemobs, mod:treechop (incompatible), mod:fancytabsections, mod:camping (incompatible), mod:kuma_api, mod:fabric_renderer_api_v1, mod:sherd_stories, mod:geckolib, mod:beautify (incompatible), mod:rogues, mod:fabric_item_api_v1, mod:mos, mod:incendium, mod:kaleidoscope_tavern, mod:villagernames, mod:prism (incompatible), mod:fabric_data_attachment_api_v1, mod:golem_patrol, mod:bookshelf, mod:railways, mod:carryon (incompatible), mod:baguettelib, mod:fzzy_config (incompatible), mod:fabric_api, mod:winteroverhaul (incompatible), mod:fabric_content_registries_v0, mod:create_connected, mod:chipped (incompatible), mod:rechiseled_chipped, mod:starcatcher (incompatible), mod:fabric_api_lookup_api_v1, mod:carryonextend, mod:biodiverse, mod:villagespawnpoint, mod:spell_power, mod:berserker_rpg, mod:forcemaster_rpg, mod:patchouli (incompatible), mod:collective, mod:connectormod, mod:resourcefullib (incompatible), mod:architectury (incompatible), mod:fetzisasiandeco, mod:justhammers (incompatible), mod:mobs_of_mythology, mod:animal_feeding_trough (incompatible), mod:fetzisdisplays, mod:simplytooltips, mod:fabric_loot_api_v2, mod:moogs_structures, mod:fabric_networking_api_v1, mod:dataanchor, mod:fabric_lifecycle_events_v1, mod:fabric_key_binding_api_v1, mod:wizards, mod:elemental_wizards_rpg, mod:fabric_transfer_api_v1, mod:handoveryouritems, mod:fabric_resource_loader_v0, mod:map_atlases, mod:bundleapi, mod:create, mod:createdeco (incompatible), mod:supplementaries, mod:deco_storage, mod:decorative_bags, mod:interiors (incompatible), mod:amendments (incompatible), mod:waystones, mod:soup_pot_texture_expansion, mod:fabric_mining_level_api_v1, mod:simplysneak, mod:mtr, mod:everycomp, mod:snowshoes, mod:mr_better_snowybiome, mod:winter_comforts, mod:blueprint, mod:boatload, mod:clayworks, mod:gallery, mod:allurement, mod:caverns_and_chasms (incompatible), mod:pet_cemetery (incompatible), mod:incubation (incompatible), mod:buzzier_bees (incompatible), mod:azurelib, mod:watut, mod:bakeries, mod:fabric_transitive_access_wideners_v1, mod:nyfsspiders (incompatible), mod:gazebo, mod:simplyswords, mod:enchdesc (incompatible), mod:moonlight (incompatible), mod:labels (incompatible), mod:endermanoverhaul (incompatible), mod:kaleidoscope_nether, mod:raid_aftermath, mod:nightlights, mod:fabric_blockrenderlayer_v1, mod:mixinsquared (incompatible), mod:snowyspirit (incompatible), mod:villagertradingplus, mod:villagersplus, mod:worthwhilewanderingtrader, mod:iceberg (incompatible), mod:ranged_weapon_api, mod:archers, mod:armory_rpgs, mod:mrpgc_skill_tree, mod:relics_rpgs, mod:more_relics, mod:jewelry, mod:arsenal, mod:additional_rpg_jewelry, mod:zombie_sieges, mod:potleaves (incompatible), mod:legendary_monsters, mod:fabric_biome_api_v1, mod:coroutil (incompatible), mod:structure_pool_api, mod:mvs, mod:creeperoverhaul, mod:mr_dynamic_lighting, mod:yet_another_config_lib_v3 (incompatible), mod:new_tenants, mod:kaleidoscope_cookery, mod:kaleidoscope_contraption, mod:kaleidoscope_chinesefood, mod:kaleidoscope_world_liquor, mod:chiselsandbits (incompatible), mod:fabric_data_generation_api_v1, mod:fabric_events_interaction_v0, mod:createaddition (incompatible), mod:copperoverthrow, file/William Wythers' Overhauled Overworld v2.1.1.zip (incompatible), file/navigable-rivers-v1.0.1.zip (incompatible), file/cliffs-and-coves-v1-0-1.zip (incompatible), tectonic/tectonic, tectonic/tectonic/overlay.mod, lithostitched/breaks_seed_parity, kaleidoscope_compat:compat, fabric, mod/starcatcher:built_in_datapacks/selling_bin_starcatcher_emeralds (incompatible), mod/starcatcher:built_in_datapacks/selling_bin_fishes (incompatible), elemental_wizards_rpg:wizard_changes, create:dynamic_data, Supplementaries Generated Pack, Everycomp Generated Pack, Snowyspirit Generated Pack, mrpgc_skill_tree_changes, additional_rpg_jewelry:jewelry_changes, kaleidoscope_chinesefood:fuzzy_cooking_recipes, mod:modernfix (incompatible), mod:ferritecore (incompatible), mod:packetfixer (incompatible), mod:chunkyautopause, mod:chunky (incompatible), mod:runes, mod:spark (incompatible), mod:immersive_optimization (incompatible)
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Experimental
+	Is Modded: Definitely; Server brand changed to 'forge'
+	Type: Dedicated Server (map_server.txt)
+	Sinytra Connector: 1.0.0-beta.49+1.20.1
+		SINYTRA CONNECTOR IS PRESENT!
+		Please verify issues are not caused by Connector before reporting them to mod authors. If you're unsure, file a report on Connector's issue tracker.
+		Connector's issue tracker can be found at https://github.com/Sinytra/Connector/issues.
+	ModLauncher: 10.0.9+10.0.9+main.dcd20f30
+	ModLauncher launch target: forgeserver
+	ModLauncher naming: srg
+	ModLauncher services: 
+		mixin-0.8.5.jar mixin PLUGINSERVICE 
+		eventbus-6.2.33.jar eventbus PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.29.jar slf4jfixer PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.29.jar object_holder_definalize PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.29.jar runtime_enum_extender PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.29.jar capability_token_subclass PLUGINSERVICE 
+		accesstransformers-8.0.4.jar accesstransformer PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.29.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-10.0.9.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-10.0.9.jar fml TRANSFORMATIONSERVICE 
+		modlauncher-10.0.9.jar mixin-transmogrifier TRANSFORMATIONSERVICE 
+		modlauncher-10.0.9.jar connector_loader TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		minecraft@1.0
+		kotlinforforge@4.12.0
+		javafml@null
+		lowcodefml@null
+	Mod List: 
+		eternalwinter-1.20.1-1.1.jar                      |Eternal Winter                |eternalwinter                 |1.20.1-1.1          |DONE      |Manifest: NOSIGNATURE
+		supermartijn642configlib-1.1.8-forge-mc1.20.LN9Bxs|SuperMartijn642's Config Libra|supermartijn642configlib      |1.1.8               |DONE      |Manifest: NOSIGNATURE
+		scena-forge-1.0.103.jar                           |Scena                         |scena                         |1.0.103             |DONE      |Manifest: NOSIGNATURE
+		tiny-multiblock-lib-forge-1.20.1-3.2.0.jar        |Tiny Multiblock Lib           |tinymultiblocklib             |3.2.0               |DONE      |Manifest: NOSIGNATURE
+		player-animation-lib-forge-1.0.2-rc1+1.20.jar     |Player Animator               |playeranimator                |1.0.2-rc1+1.20      |DONE      |Manifest: NOSIGNATURE
+		betternethermap-1.2-1.20.1.jar                    |Better Nether Map             |betternethermap               |1.2-1.20.1          |DONE      |Manifest: NOSIGNATURE
+		fabric-rendering-fluids-v1-3.0.29+4ac5e37a77.jar  |Fabric Rendering Fluids (v1)  |fabric_rendering_fluids_v1    |3.0.29+4ac5e37a77   |DONE      |Manifest: NOSIGNATURE
+		fabric-models-v0-0.4.3+7c3892a477.jar             |Fabric Models (v0)            |fabric_models_v0              |0.4.3+7c3892a477    |DONE      |Manifest: NOSIGNATURE
+		creature_catalogue-forge-1.0.0-mc1.20.1.jar       |Creature Catalogue            |creature_catalogue            |1.0.0+mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		selling_bin-1.4.3-FORGE-1.20.1.niDbB1Li.jar       |wd's Selling Bin              |selling_bin                   |1.4.3-FORGE-1.20.1  |DONE      |Manifest: NOSIGNATURE
+		NeoBackports-1.2.5.jar                            |NeoBackports                  |neobackports                  |1.2.5               |DONE      |Manifest: NOSIGNATURE
+		fabric-convention-tags-v1-1.5.6+fa3d1c0177.jar    |Fabric Convention Tags        |fabric_convention_tags_v1     |1.5.6+fa3d1c0177    |DONE      |Manifest: NOSIGNATURE
+		modernfix-forge-5.28.9+mc1.20.1.nmDcB62a.jar      |ModernFix                     |modernfix                     |5.28.9+mc1.20.1     |DONE      |Manifest: NOSIGNATURE
+		fabric-command-api-v1-1.2.35+f71b366f77.jar       |Fabric Command API (v1)       |fabric_command_api_v1         |1.2.35+f71b366f77   |DONE      |Manifest: NOSIGNATURE
+		fabric-block-view-api-v2-1.0.3+53347ba977.jar     |Fabric BlockView API (v2)     |fabric_block_view_api_v2      |1.0.3+53347ba977    |DONE      |Manifest: NOSIGNATURE
+		fabric-command-api-v2-2.2.14+561530ec77.jar       |Fabric Command API (v2)       |fabric_command_api_v2         |2.2.14+561530ec77   |DONE      |Manifest: NOSIGNATURE
+		YungsApi-1.20-Forge-4.0.6.jar                     |YUNG's API                    |yungsapi                      |1.20-Forge-4.0.6    |DONE      |Manifest: NOSIGNATURE
+		crimsalchemy-1.0.1-1.20.1.zvCjzTJZ.jar            |Crim's Alchemy                |crimsalchemy                  |1.0.1-1.20.1        |DONE      |Manifest: NOSIGNATURE
+		bagus_lib-1.20.1-5.6.1.jar                        |Bagus Lib                     |bagus_lib                     |1.20.1-5.6.1        |DONE      |Manifest: NOSIGNATURE
+		BotanyPotsTiers-Forge-1.20.1-6.0.2.fvMhZPuf.jar   |BotanyPotsTiers               |botanypotstiers               |6.0.1               |DONE      |Manifest: NOSIGNATURE
+		tiny-config-3.1.0+1.20.1-forge.jar                |Tiny Config                   |tiny_config                   |3.1.0               |DONE      |Manifest: NOSIGNATURE
+		guardvillagers-1.20.1-1.6.19.H1sntfo8.jar         |Guard Villagers               |guardvillagers                |1.20.1-1.6.19       |DONE      |Manifest: NOSIGNATURE
+		kaleidoscopedoll-1.4.2-forge+mc1.20.1.vQLjjxNs.jar|Kaleidoscope Doll             |kaleidoscope_doll             |1.4.2-forge+mc1.20.1|DONE      |Manifest: NOSIGNATURE
+		decorative_core-2.0705-forge-1.20.1.g0YZhKZF.jar  |Decorative Core               |decorative_core               |2.0705-forge-1.20.1 |DONE      |Manifest: NOSIGNATURE
+		balm-forge-1.20.1-7.3.44.MBAkmtvl.jar             |Balm                          |balm                          |7.3.44              |DONE      |Manifest: NOSIGNATURE
+		SnowRealMagic-1.20.1-Forge-10.7.0.iJNje1E8.jar    |Snow! Real Magic!             |snowrealmagic                 |10.7.0              |DONE      |Manifest: NOSIGNATURE
+		fabric-screen-api-v1-2.0.9+45a670a577.jar         |Fabric Screen API (v1)        |fabric_screen_api_v1          |2.0.9+45a670a577    |DONE      |Manifest: NOSIGNATURE
+		geysers-1.0609-forge-1.20.1.66579yKW.jar          |Geysers                       |geysers                       |1.0609              |DONE      |Manifest: NOSIGNATURE
+		cloth-config-11.1.136-forge.jar                   |Cloth Config v10 API          |cloth_config                  |11.1.136            |DONE      |Manifest: NOSIGNATURE
+		athena-forge-1.20.1-3.1.2.b1ZV3DIJ.jar            |Athena                        |athena                        |3.1.2               |DONE      |Manifest: NOSIGNATURE
+		corpse-forge-1.20.1-1.0.23.jar                    |Corpse                        |corpse                        |1.20.1-1.0.23       |DONE      |Manifest: NOSIGNATURE
+		handcrafted-forge-1.20.1-3.0.6.pJmCFF0p.jar       |Handcrafted                   |handcrafted                   |3.0.6               |DONE      |Manifest: NOSIGNATURE
+		fabric-game-rule-api-v1-1.0.41+683d4da877.jar     |Fabric Game Rule API (v1)     |fabric_game_rule_api_v1       |1.0.41+683d4da877   |DONE      |Manifest: NOSIGNATURE
+		ghost_crews-forge-1.0.1-mc1.20.1.jar              |Ghost Crews                   |ghost_crews                   |1.0.1+mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		create_deep_dark-1.7.0-forge-1.20.1.jar           |Create: Deep Dark             |create_deep_dark              |1.7.0               |DONE      |Manifest: NOSIGNATURE
+		do_a_barrel_roll-forge-3.5.6+1.20.1.jar           |Do a Barrel Roll              |do_a_barrel_roll              |3.5.6+1.20.1        |DONE      |Manifest: NOSIGNATURE
+		awcapi-neoforge-1.20.1-1.0.3.jar                  |Advanced Wall Climber API     |awcapi                        |1.0.3               |DONE      |Manifest: NOSIGNATURE
+		supermartijn642corelib-1.1.26b-forge-mc1.20.1.rOUB|SuperMartijn642's Core Lib    |supermartijn642corelib        |1.1.26+b            |DONE      |Manifest: NOSIGNATURE
+		resourcefulconfig-forge-1.20.1-2.1.3.jar          |Resourcefulconfig             |resourcefulconfig             |2.1.3               |DONE      |Manifest: NOSIGNATURE
+		Darker Depths-1.20.1-2.1.5.jar                    |Darker Depths                 |darkerdepths                  |2.1.5               |DONE      |Manifest: NOSIGNATURE
+		tidal-towns-2.0.jar                               |Tidal Towns                   |mr_tidal_towns                |2.0                 |DONE      |Manifest: NOSIGNATURE
+		spark-1.10.53-forge.jar                           |spark                         |spark                         |1.10.53             |DONE      |Manifest: NOSIGNATURE
+		ManyIdeasCore-1.20.1-1.6.1.BBY8EPJt.jar           |ManyIdeas Core                |manyideas_core                |1.6.1               |DONE      |Manifest: NOSIGNATURE
+		frosted-friends-1.20.1-1.0.7.jar                  |Frosted Friends               |frosted_friends               |1.0.7               |DONE      |Manifest: NOSIGNATURE
+		curios-forge-5.14.1+1.20.1.vvuO3ImH.jar           |Curios API                    |curios                        |5.14.1+1.20.1       |DONE      |Manifest: NOSIGNATURE
+		dungeons-and-taverns-3.0.3.f.jar                  |Dungeons and Taverns          |mr_dungeons_andtaverns        |3.0.3.f             |DONE      |Manifest: NOSIGNATURE
+		fabric-entity-events-v1-1.6.1+4ca7515277.jar      |Fabric Entity Events (v1)     |fabric_entity_events_v1       |1.6.1+4ca7515277    |DONE      |Manifest: NOSIGNATURE
+		tru.e-ending-v1.1.0c.jar                          |True Ending: Ender Dragon Over|mr_limesplatus_ending         |1-v1.1.0c           |DONE      |Manifest: NOSIGNATURE
+		libtooltips-2.3.2-FORGE-1.20.1.L95W3cqk.jar       |wd's Tooltips Library         |libtooltips                   |2.3.2-FORGE-1.20.1  |DONE      |Manifest: NOSIGNATURE
+		fabric-rendering-data-attachment-v1-0.3.39+a6081af|Fabric Rendering Data Attachme|fabric_rendering_data_attachme|0.3.39+a6081afc77   |DONE      |Manifest: NOSIGNATURE
+		windswept-1.20.1-3.0.4.jar                        |Windswept                     |windswept                     |3.0.4               |DONE      |Manifest: NOSIGNATURE
+		ghosts-forge-1.20.1-1.4.0.jar                     |Ghosts                        |ghosts                        |1.4.0               |DONE      |Manifest: NOSIGNATURE
+		DarkPaintings-Forge-1.20.1-17.0.6.jar             |DarkPaintings                 |darkpaintings                 |17.0.6              |DONE      |Manifest: eb:c4:b1:67:8b:f9:0c:db:dc:4f:01:b1:8e:61:64:39:4c:10:85:0b:a6:c4:c7:48:f0:fa:95:f2:cb:08:3a:e5
+		mezz_config-1.20.1-forge-0.7.1.jar                |MezzConfig                    |mezz_config                   |0.7.1               |DONE      |Manifest: NOSIGNATURE
+		fabric-client-tags-api-v1-1.1.3+5d6761b877.jar    |Fabric Client Tags            |fabric_client_tags_api_v1     |1.1.3+5d6761b877    |DONE      |Manifest: NOSIGNATURE
+		SmartBrainLib-forge-1.20.1-1.15.jar               |SmartBrainLib                 |smartbrainlib                 |1.15                |DONE      |Manifest: NOSIGNATURE
+		fabric-dimensions-v1-2.1.55+8005d10d77.jar        |Fabric Dimensions API (v1)    |fabric_dimensions_v1          |2.1.55+8005d10d77   |DONE      |Manifest: NOSIGNATURE
+		Kiwi-1.20.1-Forge-11.10.3.ufdDoWPd.jar            |Kiwi Library                  |kiwi                          |11.10.3+forge       |DONE      |Manifest: NOSIGNATURE
+		hapi-forge-1.20.1-1.2.0.yv9f5EAG.jar              |Hybrid API                    |hapi                          |1.2.0               |DONE      |Manifest: NOSIGNATURE
+		bellsandwhistles-0.4.5-1.20.x-Create6.0+.jar      |Create: Bells & Whistles      |bellsandwhistles              |0.4.3-1.20.x        |DONE      |Manifest: NOSIGNATURE
+		spell_engine-forge-1.10.10+1.20.1.XvoWJaA2.jar    |Spell Engine                  |spell_engine                  |1.10.10+1.20.1      |DONE      |Manifest: NOSIGNATURE
+		more_rpg_library-forge-2.7.3+1.20.1.jar           |More RPG Library              |more_rpg_classes              |2.7.3               |DONE      |Manifest: NOSIGNATURE
+		puffish_skills-0.19.2-1.20-forge.hqQqvaa4.jar     |Pufferfish's Skills           |puffish_skills                |0.19.2              |DONE      |Manifest: NOSIGNATURE
+		mowziesmobs-1.8.2.jar                             |Mowzie's Mobs                 |mowziesmobs                   |1.8.2               |DONE      |Manifest: NOSIGNATURE
+		rechiseled-1.2.6-forge-mc1.20.1.B0g2vT6l.jar      |Rechiseled                    |rechiseled                    |1.2.6               |DONE      |Manifest: NOSIGNATURE
+		create_prismarine_automation-1.20.1-forge.jar     |Create Prismarine Automation  |createprismarineautomation    |1.0.0               |DONE      |Manifest: NOSIGNATURE
+		fabric-model-loading-api-v1-1.0.4+6274ab9d77.jar  |Fabric Model Loading API (v1) |fabric_model_loading_api_v1   |1.0.4+6274ab9d77    |DONE      |Manifest: NOSIGNATURE
+		lithostitched-forge-1.20.1-1.4.12.jar             |Lithostitched                 |lithostitched                 |1.4.12              |DONE      |Manifest: NOSIGNATURE
+		fabric-screen-handler-api-v1-1.3.33+561530ec77.jar|Fabric Screen Handler API (v1)|fabric_screen_handler_api_v1  |1.3.33+561530ec77   |DONE      |Manifest: NOSIGNATURE
+		fabric-rendering-v1-3.0.9+66e9a48f77.jar          |Fabric Rendering (v1)         |fabric_rendering_v1           |3.0.9+66e9a48f77    |DONE      |Manifest: NOSIGNATURE
+		fabric-renderer-indigo-1.5.3+b5b2da4177.jar       |Fabric Renderer - Indigo      |fabric_renderer_indigo        |1.5.3+b5b2da4177    |DONE      |Manifest: NOSIGNATURE
+		mobplayeranimator-forge-1.20.1-1.3.3-all.jar      |Mob Player Animator           |mobplayeranimator             |1.3.3               |DONE      |Manifest: NOSIGNATURE
+		bettermobcombat-forge-1.20.1-1.3.0-all.jar        |Better Mob Combat             |bettermobcombat               |1.3.0               |DONE      |Manifest: NOSIGNATURE
+		immersive_optimization-forge-1.20.1-0.3.0.jar     |Immersive Optimization        |immersive_optimization        |0.3.0               |DONE      |Manifest: NOSIGNATURE
+		NaturesCompass-1.20.1-1.12.0-forge.fPetb5Kh.jar   |Nature's Compass              |naturescompass                |1.20.1-1.12.0-forge |DONE      |Manifest: NOSIGNATURE
+		occupied_villages-forge-1.0.1-mc1.20.1.jar        |Occupied Villages             |occupied_villages             |1.0.1+mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		BotanyPots-Forge-1.20.1-13.0.43.U6BUTZ7K.jar      |BotanyPots                    |botanypots                    |13.0.43             |DONE      |Manifest: NOSIGNATURE
+		rechiseledcreate-1.1.1-forge-mc1.20.E6867niZ.jar  |Rechiseled: Create            |rechiseledcreate              |1.1.1               |DONE      |Manifest: NOSIGNATURE
+		illager_scouts-forge-1.0.1-mc1.20.1.jar           |Illager Scouts                |illager_scouts                |1.0.1+mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		skill_tree-forge-1.6.2+1.20.1.PjDhruSC.jar        |Skill Tree (RPG Series)       |skill_tree_rpgs               |1.6.2               |DONE      |Manifest: NOSIGNATURE
+		createhorsepower-1.20.1-1.1.0.jar                 |Create Horse Power            |createhorsepower              |1.20.1-1.1.0        |DONE      |Manifest: NOSIGNATURE
+		corpsecurioscompat-1.20.1-Forge-4.2.1.jar         |Corpse Curios Compatibility   |corpsecurioscompat            |4.2.1               |DONE      |Manifest: NOSIGNATURE
+		shield_api-forge-2.2.0+1.20.1.y9clIFY4.jar        |ShieldAPI                     |shield_api                    |2.2.0+1.20.1        |DONE      |Manifest: NOSIGNATURE
+		ManyIdeasChristmas-1.20.1-1.0.1.9P4EZygx.jar      |ManyIdeas Christmas           |manyideas_christmas           |1.0.1               |DONE      |Manifest: NOSIGNATURE
+		fusion-1.3.16-forge-mc1.20.1.p19vrgc2.jar         |Fusion                        |fusion                        |1.3.16              |DONE      |Manifest: NOSIGNATURE
+		mythicmounts-20.1-7.4.2-forge.jar                 |MythicMounts                  |mythicmounts                  |20.1-7.4.2-forge    |DONE      |Manifest: NOSIGNATURE
+		fabric-particles-v1-1.1.3+78e1ecb877.jar          |Fabric Particles (v1)         |fabric_particles_v1           |1.1.3+78e1ecb877    |DONE      |Manifest: NOSIGNATURE
+		forge-1.20.1-47.4.29-universal.jar                |Forge                         |forge                         |47.4.29             |DONE      |Manifest: NOSIGNATURE
+		hunters_return-1.20.1-11.8.0.jar                  |Hunters Returns               |hunters_return                |1.20.1-11.8.0       |DONE      |Manifest: NOSIGNATURE
+		tectonic-3.0.17-forge-1.20.1.jar                  |Tectonic                      |tectonic                      |3.0.17              |DONE      |Manifest: NOSIGNATURE
+		server-1.20.1-20230612.114412-srg.jar             |Minecraft                     |minecraft                     |1.20.1              |DONE      |Manifest: NOSIGNATURE
+		christmasmusicdiscs-1.20.1-v1.2.46okniky.jar      |christmasmusicdiscs           |christmasmusicdiscs           |1.0.0               |DONE      |Manifest: NOSIGNATURE
+		create_wrapped-1.0.3-forge-1.20.1.93UfVKfq.jar    |Create: Wrapped               |create_wrapped                |1.0.3               |DONE      |Manifest: NOSIGNATURE
+		voicechat-forge-1.20.1-2.6.27.jar                 |Simple Voice Chat             |voicechat                     |1.20.1-2.6.27       |DONE      |Manifest: NOSIGNATURE
+		sound-physics-remastered-forge-1.20.1-1.5.1.jar   |Sound Physics Remastered      |sound_physics_remastered      |1.20.1-1.5.1        |DONE      |Manifest: NOSIGNATURE
+		fabric-api-base-0.4.32+ef105b4977.jar             |Fabric API Base               |fabric_api_base               |0.4.32+ef105b4977   |DONE      |Manifest: NOSIGNATURE
+		bettercombat-forge-1.9.0+1.20.1.5sy6g3kz.jar      |Better Combat                 |bettercombat                  |1.9.0+1.20.1        |DONE      |Manifest: NOSIGNATURE
+		combatroll-forge-1.3.3+1.20.1.jar                 |Combat Roll                   |combatroll                    |1.3.3+1.20.1        |DONE      |Manifest: NOSIGNATURE
+		createoreexcavation-1.20-1.6.6.jar                |Create Ore Excavation         |createoreexcavation           |1.6.6               |DONE      |Manifest: NOSIGNATURE
+		fabric-block-api-v1-1.0.12+0e6cb7f777.jar         |Fabric Block API (v1)         |fabric_block_api_v1           |1.0.12+0e6cb7f777   |DONE      |Manifest: NOSIGNATURE
+		Corgilib-Forge-1.20.1-4.0.3.6.jar                 |CorgiLib                      |corgilib                      |4.0.3.6             |DONE      |Manifest: NOSIGNATURE
+		fabric-resource-conditions-api-v1-2.3.9+996d00b277|Fabric Resource Conditions API|fabric_resource_conditions_api|2.3.9+996d00b277    |DONE      |Manifest: NOSIGNATURE
+		MoogsMineshaftsReimagined-universal-1.20-1.1.0.jar|MoogsMineshaftsReimagined     |mmr                           |1.1.0               |DONE      |Manifest: NOSIGNATURE
+		kffmod-4.12.0.jar                                 |Kotlin For Forge              |kotlinforforge                |4.12.0              |DONE      |Manifest: NOSIGNATURE
+		flywheel-forge-1.20.1-1.0.5.jar                   |Flywheel                      |flywheel                      |1.0.5               |DONE      |Manifest: NOSIGNATURE
+		Ponder-Forge-1.20.1-1.0.91.jar                    |Ponder                        |ponder                        |1.0.91              |DONE      |Manifest: NOSIGNATURE
+		fabric-item-group-api-v1-4.0.14+c9161c2d77.jar    |Fabric Item Group API (v1)    |fabric_item_group_api_v1      |4.0.14+c9161c2d77   |DONE      |Manifest: NOSIGNATURE
+		hermit_huts-forge-1.0.0-mc1.20.1.jar              |Hermit Huts                   |hermit_huts                   |1.0.0+mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		kaleidoscope_end-1.0.14-forge+mc1.20.1.8GKUHBM6.ja|Kaleidoscope End              |kaleidoscope_end              |1.0.14-forge+mc1.20.|DONE      |Manifest: NOSIGNATURE
+		kaleidoscope_compat-2.6.5-forge mc1.20.1-Patch.2.X|Kaleidoscope Compat           |kaleidoscope_compat           |2.6.5-forge+mc1.20.1|DONE      |Manifest: NOSIGNATURE
+		cosmeticcorpsecompat-1.20.1-Forge-4.0.1.jar       |Cosmetic Armor x Corpse Compat|cosmeticcorpsecompat          |4.0.1               |DONE      |Manifest: NOSIGNATURE
+		fabric-registry-sync-v0-2.3.6+1c0ea72177.jar      |Fabric Registry Sync (v0)     |fabric_registry_sync_v0       |2.3.6+1c0ea72177    |DONE      |Manifest: NOSIGNATURE
+		fabric-recipe-api-v1-1.0.24+514a076577.jar        |Fabric Recipe API (v1)        |fabric_recipe_api_v1          |1.0.24+514a076577   |DONE      |Manifest: NOSIGNATURE
+		fabric-object-builder-api-v1-11.1.5+f8c414ce77.jar|Fabric Object Builder API (v1)|fabric_object_builder_api_v1  |11.1.5+f8c414ce77   |DONE      |Manifest: NOSIGNATURE
+		PuzzlesLib-v8.0.15-1.20.1-Forge.jar               |Puzzles Lib                   |puzzleslib                    |8.0.15              |DONE      |Manifest: 9a:09:85:98:65:c4:8c:11:c5:49:f6:d6:33:23:39:df:8d:b4:ff:92:84:b8:bd:a5:83:9f:ac:7f:2a:d1:4b:6a
+		ColdSweat-2.4.5.jar                               |Cold Sweat                    |cold_sweat                    |2.4.5               |DONE      |Manifest: NOSIGNATURE
+		fabric-sound-api-v1-1.0.14+4f23bd8477.jar         |Fabric Sound API (v1)         |fabric_sound_api_v1           |1.0.14+4f23bd8477   |DONE      |Manifest: NOSIGNATURE
+		immersive_melodies-0.8.5+1.20.1-forge.jar         |Immersive Melodies            |immersive_melodies            |0.8.5+1.20.1        |DONE      |Manifest: NOSIGNATURE
+		hybrid_aquatic-forge-1.20.1-1.7.4.HH4FjUqN.jar    |Hybrid Aquatic                |hybrid_aquatic                |1.7.4               |DONE      |Manifest: NOSIGNATURE
+		fabric-message-api-v1-5.1.10+52cc178c77.jar       |Fabric Message API (v1)       |fabric_message_api_v1         |5.1.10+52cc178c77   |DONE      |Manifest: NOSIGNATURE
+		cosmeticarmorreworked-1.20.1-v1a.jar              |CosmeticArmorReworked         |cosmeticarmorreworked         |1.20.1-v1a          |DONE      |Manifest: 5e:ed:25:99:e4:44:14:c0:dd:89:c1:a9:4c:10:b5:0d:e4:b1:52:50:45:82:13:d8:d0:32:89:67:56:57:01:53
+		armor_model_api-forge-1.0.0+1.20.1.jar            |Armor Model API               |armor_model_api               |1.0.0+1.20.1        |DONE      |Manifest: NOSIGNATURE
+		phantasm-1.4.jar                                  |End's Phantasm                |phantasm                      |1.4                 |DONE      |Manifest: NOSIGNATURE
+		snowballsfreezemobs-1.20.1-4.1.ETKe9DNz.jar       |Snowballs Freeze Mobs         |snowballsfreezemobs           |4.1                 |DONE      |Manifest: NOSIGNATURE
+		TreeChop-1.20.1-forge-0.19.0.gHoB7SHO.jar         |HT's TreeChop                 |treechop                      |0.18.8              |DONE      |Manifest: NOSIGNATURE
+		fancytabsections-6.3-FORGE-1.20.1.K0NYarUG.jar    |Fancy Tab Sections            |fancytabsections              |6.3-FORGE-1.20.1    |DONE      |Manifest: NOSIGNATURE
+		camping-forge-1.20.1-2.0.0.uJXTNuf0.jar           |Camping                       |camping                       |2.0.0               |DONE      |Manifest: NOSIGNATURE
+		kuma-api-forge-20.1.12+1.20.1.jar                 |KumaAPI                       |kuma_api                      |20.1.12             |DONE      |Manifest: NOSIGNATURE
+		fabric-renderer-api-v1-3.2.2+cf68abbe77.jar       |Fabric Renderer API (v1)      |fabric_renderer_api_v1        |3.2.2+cf68abbe77    |DONE      |Manifest: NOSIGNATURE
+		sherd_stories-forge-1.0.1-mc1.20.1.jar            |Sherd Stories                 |sherd_stories                 |1.0.1+mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		geckolib-forge-1.20.1-4.8.6.8BmcQJ2H.jar          |GeckoLib 4                    |geckolib                      |4.8.6               |DONE      |Manifest: NOSIGNATURE
+		beautify-2.0.2.9BPuv4vL.jar                       |Beautify                      |beautify                      |2.0.2               |DONE      |Manifest: NOSIGNATURE
+		rogues-forge-3.1.3+1.20.1.3MKqoGuP.jar            |Rogues & Warriors (RPG Series)|rogues                        |3.1.3               |DONE      |Manifest: NOSIGNATURE
+		fabric-item-api-v1-2.1.29+4d0bbcfa77.jar          |Fabric Item API (v1)          |fabric_item_api_v1            |2.1.29+4d0bbcfa77   |DONE      |Manifest: NOSIGNATURE
+		MoogsOceanStructures-universal-1.20-1.1.0.jar     |MoogsOceanStructures          |mos                           |1.1.0               |DONE      |Manifest: NOSIGNATURE
+		Incendium_1.20.x_v5.3.5.jar                       |Incendium                     |incendium                     |5.3.5               |DONE      |Manifest: NOSIGNATURE
+		kaleidoscopetavern-1.2.0-forge+mc1.20.1.r9RZvhiJ.j|Kaleidoscope Tavern           |kaleidoscope_tavern           |1.2.0-forge+mc1.20.1|DONE      |Manifest: NOSIGNATURE
+		villagernames-1.20.1-9.0.gqRXDo8B.jar             |Villager Names                |villagernames                 |9.0                 |DONE      |Manifest: NOSIGNATURE
+		Prism-1.20.1-forge-1.0.5.jar                      |Prism                         |prism                         |1.0.5               |DONE      |Manifest: NOSIGNATURE
+		chunky-autopause-1.20.1-0.0.2.jar                 |Chunky Autopause              |chunkyautopause               |0.0.2               |DONE      |Manifest: NOSIGNATURE
+		fabric-data-attachment-api-v1-1.0.2+30ef839e77.jar|Fabric Data Attachment API (v1|fabric_data_attachment_api_v1 |1.0.2+30ef839e77    |DONE      |Manifest: NOSIGNATURE
+		golem_patrol-forge-1.0.1-mc1.20.1.jar             |Golem Patrol                  |golem_patrol                  |1.0.1+mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		Bookshelf-Forge-1.20.1-20.2.15.uy4Cnpcm.jar       |Bookshelf                     |bookshelf                     |20.2.15             |DONE      |Manifest: eb:c4:b1:67:8b:f9:0c:db:dc:4f:01:b1:8e:61:64:39:4c:10:85:0b:a6:c4:c7:48:f0:fa:95:f2:cb:08:3a:e5
+		Steam_Rails-1.7.3+forge-mc1.20.1.jar              |Create: Steam 'n' Rails       |railways                      |1.7.3+forge-mc1.20.1|DONE      |Manifest: NOSIGNATURE
+		carryon-forge-1.20.1-2.1.2.7.jar                  |Carry On                      |carryon                       |2.1.2.7             |DONE      |Manifest: NOSIGNATURE
+		baguettelib-1.20.1-Forge-2.0.7.jar                |BaguetteLib                   |baguettelib                   |2.0.7               |DONE      |Manifest: NOSIGNATURE
+		fzzy_config-0.7.7+1.20.1+forge.jar                |Fzzy Config                   |fzzy_config                   |0.7.7+1.20.1+forge  |DONE      |Manifest: NOSIGNATURE
+		fabric-api-0.92.6+1.11.15+1.20.1.Aqlf1Shp.jar     |Forgified Fabric API          |fabric_api                    |0.92.6+1.11.15+1.20.|DONE      |Manifest: NOSIGNATURE
+		WinterOverhaul-Forge-3.0.2+1.20.1.jar             |Winter Overhaul               |winteroverhaul                |3.0.0               |DONE      |Manifest: NOSIGNATURE
+		fabric-content-registries-v0-4.0.13+a670df1e77.jar|Fabric Content Registries (v0)|fabric_content_registries_v0  |4.0.13+a670df1e77   |DONE      |Manifest: NOSIGNATURE
+		create_connected-1.2.4-mc1.20.1-all.jar           |Create: Connected             |create_connected              |1.2.4-mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		chipped-forge-1.20.1-3.0.7.BAscRYKm.jar           |Chipped                       |chipped                       |3.0.7               |DONE      |Manifest: NOSIGNATURE
+		rechiseled_chipped-2.0-1.20.1.ryYcxeeA.jar        |Rechiseled: Chipped           |rechiseled_chipped            |1.2                 |DONE      |Manifest: NOSIGNATURE
+		starcatcher-2.3.19-FORGE-1.20.1.jar               |starcatcher                   |starcatcher                   |2.3.19-FORGE-1.20.1 |DONE      |Manifest: NOSIGNATURE
+		fabric-api-lookup-api-v1-1.6.37+67f9824077.jar    |Fabric API Lookup API (v1)    |fabric_api_lookup_api_v1      |1.6.37+67f9824077   |DONE      |Manifest: NOSIGNATURE
+		Chunky-1.3.146.jar                                |Chunky                        |chunky                        |1.3.146             |DONE      |Manifest: NOSIGNATURE
+		CarryOnExtend-1.4.2-1.20.1-Forge.jar              |CarryOnExtend                 |carryonextend                 |1.4.2               |DONE      |Manifest: NOSIGNATURE
+		Biodiverse-2.1.jar                                |Biodiverse                    |biodiverse                    |1.1.0               |DONE      |Manifest: NOSIGNATURE
+		villagespawnpoint-1.20.1-6.1.jar                  |Village Spawn Point           |villagespawnpoint             |6.1                 |DONE      |Manifest: NOSIGNATURE
+		spell_power-forge-1.6.1+1.20.1.8ooWzSQP.jar       |Spell Power Attribute         |spell_power                   |1.6.1+1.20.1        |DONE      |Manifest: NOSIGNATURE
+		berserker_rpg-forge-3.1.3+1.20.1.jar              |Berserker                     |berserker_rpg                 |3.1.3               |DONE      |Manifest: NOSIGNATURE
+		forcemaster_rpg-forge-3.1.2+1.20.1.jar            |Forcemaster                   |forcemaster_rpg               |3.1.2               |DONE      |Manifest: NOSIGNATURE
+		Patchouli-1.20.1-85-FORGE.jar                     |Patchouli                     |patchouli                     |1.20.1-85-FORGE     |DONE      |Manifest: NOSIGNATURE
+		collective-1.20.1-8.88.e0M1UDsY.jar               |Collective                    |collective                    |8.88                |DONE      |Manifest: NOSIGNATURE
+		Connector-1.0.0-beta.49+1.20.1-mod.jar            |Connector                     |connectormod                  |1.0.0-beta.49+1.20.1|DONE      |Manifest: NOSIGNATURE
+		resourcefullib-forge-1.20.1-2.1.29.G1hIVOrD.jar   |Resourceful Lib               |resourcefullib                |2.1.29              |DONE      |Manifest: NOSIGNATURE
+		architectury-9.2.14-forge.jar                     |Architectury                  |architectury                  |9.2.14              |DONE      |Manifest: NOSIGNATURE
+		fetzisasiandeco-forge-1.8.2.1-1.20.1.Eg3hDPUB.jar |Fetzi's Asian Decoration      |fetzisasiandeco               |1.8.2.1             |DONE      |Manifest: NOSIGNATURE
+		justhammers-forge-2.0.3+mc1.20.1.jar              |Just Hammers                  |justhammers                   |2.0.3+mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		mobs_of_mythology-forge-3.0.0.jar                 |Mobs of Mythology             |mobs_of_mythology             |3.0.0               |DONE      |Manifest: NOSIGNATURE
+		animal_feeding_trough-1.1.0+1.20.1-forge.jar      |Animal Feeding Trough         |animal_feeding_trough         |1.1.0+1.20.1-forge  |DONE      |Manifest: NOSIGNATURE
+		fetzisdisplays-forge-1.1.1-1.20.1.NeiloyHm.jar    |Fetzi's Displays              |fetzisdisplays                |1.1.1               |DONE      |Manifest: NOSIGNATURE
+		SimplyTooltips-forge-0.1.5-1.20.1.jar             |Simply Tooltips               |simplytooltips                |0.1.5-1.20.1        |DONE      |Manifest: NOSIGNATURE
+		fabric-loot-api-v2-1.2.3+eb28f93e77.jar           |Fabric Loot API (v2)          |fabric_loot_api_v2            |1.2.3+eb28f93e77    |DONE      |Manifest: NOSIGNATURE
+		MoogsStructureLib-forge-1.20-3.4.2.jar            |Moog's Structure Lib          |moogs_structures              |3.4.2               |DONE      |Manifest: NOSIGNATURE
+		fabric-networking-api-v1-1.3.14+fb7c822677.jar    |Fabric Networking API (v1)    |fabric_networking_api_v1      |1.3.14+fb7c822677   |DONE      |Manifest: NOSIGNATURE
+		Data_Anchor-forge-1.20.1-1.0.0.24.jar             |Data Anchor                   |dataanchor                    |1.0.0.24            |DONE      |Manifest: NOSIGNATURE
+		fabric-lifecycle-events-v1-2.2.23+afab492177.jar  |Fabric Lifecycle Events (v1)  |fabric_lifecycle_events_v1    |2.2.23+afab492177   |DONE      |Manifest: NOSIGNATURE
+		fabric-key-binding-api-v1-1.0.38+561530ec77.jar   |Fabric Key Binding API (v1)   |fabric_key_binding_api_v1     |1.0.38+561530ec77   |DONE      |Manifest: NOSIGNATURE
+		fabric-transfer-api-v1-3.3.6+25eff73b77.jar       |Fabric Transfer API (v1)      |fabric_transfer_api_v1        |3.3.6+25eff73b77    |DONE      |Manifest: NOSIGNATURE
+		handoveryouritems-1.20.1-4.0.Z9RMqaGu.jar         |Hand Over Your Items          |handoveryouritems             |4.0                 |DONE      |Manifest: NOSIGNATURE
+		fabric-resource-loader-v0-0.11.12+4b4151c077.jar  |Fabric Resource Loader (v0)   |fabric_resource_loader_v0     |0.11.12+4b4151c077  |DONE      |Manifest: NOSIGNATURE
+		map_atlases-1.20-6.0.20.jar                       |Map Atlases                   |map_atlases                   |1.20-6.0.20         |DONE      |Manifest: NOSIGNATURE
+		bundle-api-forge-1.3.0+1.20.1.jar                 |BundleAPI                     |bundleapi                     |1.3.0               |DONE      |Manifest: NOSIGNATURE
+		runes-forge-1.3.2+1.20.1.jar                      |Runes                         |runes                         |1.3.2               |DONE      |Manifest: NOSIGNATURE
+		paladins-forge-3.1.3+1.20.1.FxXkHaLe.jar          |Paladins & Priests (RPG Series|paladins                      |3.1.3               |DONE      |Manifest: NOSIGNATURE
+		wizards-forge-3.1.3+1.20.1.NkGaQMDA.jar           |Wizards (RPG Series)          |wizards                       |3.1.3               |DONE      |Manifest: NOSIGNATURE
+		elemental_wizards_rpg-forge-3.1.1+1.20.1.jar      |Elemental Wizards (RPG Series |elemental_wizards_rpg         |3.1.1               |DONE      |Manifest: NOSIGNATURE
+		create-1.20.1-6.0.8.LNytGWDc.jar                  |Create                        |create                        |6.0.8               |DONE      |Manifest: NOSIGNATURE
+		createdeco-2.0.3-1.20.1-forge.jar                 |Create Deco                   |createdeco                    |2.0.3-1.20.1-forge  |DONE      |Manifest: NOSIGNATURE
+		supplementaries-1.20-3.1.45-forge.fFEIiSDQ.jar    |Supplementaries               |supplementaries               |1.20-3.1.45         |DONE      |Manifest: NOSIGNATURE
+		deco_storage-4.0909-forge-1.20.1.DLpaTTzJ.jar     |Decorative Storage            |deco_storage                  |4.0909-forge-1.20.1 |DONE      |Manifest: NOSIGNATURE
+		decorative_bags-1.0104-forge-1.20.1.wELUtzbw.jar  |Decorative Bags               |decorative_bags               |1.0104-forge-1.20.1 |DONE      |Manifest: NOSIGNATURE
+		interiors-1.20.1-forge-0.6.0.jar                  |Create: Interiors             |interiors                     |0.6.0               |DONE      |Manifest: NOSIGNATURE
+		amendments-1.20-2.2.6.jar                         |Amendments                    |amendments                    |1.20-2.2.6          |DONE      |Manifest: NOSIGNATURE
+		waystones-forge-1.20.1-14.1.21.LOpKHB2A.jar       |Waystones                     |waystones                     |14.1.21             |DONE      |Manifest: NOSIGNATURE
+		Kaleidoscope Texture Expansion-Forge-1.20.1-2.12.0|森罗厨房：乐此不疲                     |soup_pot_texture_expansion    |2.12.0              |DONE      |Manifest: NOSIGNATURE
+		fabric-mining-level-api-v1-2.1.52+561530ec77.jar  |Fabric Mining Level API (v1)  |fabric_mining_level_api_v1    |2.1.52+561530ec77   |DONE      |Manifest: NOSIGNATURE
+		simplysneak-1.1.1-1.20.1.jar                      |simplysneak                   |simplysneak                   |1.1.1               |DONE      |Manifest: NOSIGNATURE
+		MoogsTemplesReimagined-universal-1.20-2.0.3.jar   |MoogsTemplesReimagined        |mtr                           |2.0.3               |DONE      |Manifest: NOSIGNATURE
+		everycomp-1.20-2.9.30-forge.eiktJyw1.jar          |Every Compat                  |everycomp                     |1.20-2.9.30         |DONE      |Manifest: NOSIGNATURE
+		snowshoes-1.1.jar                                 |Snowshoes Mod                 |snowshoes                     |1.1                 |DONE      |Manifest: NOSIGNATURE
+		better-snowy-biome-v2.5.1.qW8hUuD1.jar            |Snowy Biomes: Enhanced        |mr_better_snowybiome          |1-v2.5.1            |DONE      |Manifest: NOSIGNATURE
+		winter_comforts-beta-0.0.1-forge-1.20.1.DfyGXmBs.j|Winter Comforts               |winter_comforts               |1.0.0-1.20.1        |DONE      |Manifest: NOSIGNATURE
+		blueprint-1.20.1-7.1.5.VsM5EDoI.jar               |Blueprint                     |blueprint                     |7.1.5               |DONE      |Manifest: NOSIGNATURE
+		boatload-1.20.1-5.0.1.hevpK888.jar                |Boatload                      |boatload                      |5.0.1               |DONE      |Manifest: NOSIGNATURE
+		clayworks-1.20.1-3.0.4.1iicrEO3.jar               |Clayworks                     |clayworks                     |3.0.4               |DONE      |Manifest: NOSIGNATURE
+		gallery-1.20.1-1.0.3.EOA6vv83.jar                 |Gallery                       |gallery                       |1.0.3               |DONE      |Manifest: NOSIGNATURE
+		allurement-1.20.1-4.0.0.eIO12l2t.jar              |Allurement                    |allurement                    |4.0.0               |DONE      |Manifest: NOSIGNATURE
+		caverns_and_chasms-1.20.1-2.1.3.tfjmPSbI.jar      |Caverns & Chasms              |caverns_and_chasms            |2.1.3               |DONE      |Manifest: NOSIGNATURE
+		pet_cemetery-1.20.1-2.0.0.M6tSWZ4N.jar            |Pet Cemetery                  |pet_cemetery                  |2.0.0               |DONE      |Manifest: NOSIGNATURE
+		incubation-1.20.1-4.0.4.A4Xrv60A.jar              |Incubation                    |incubation                    |4.0.4               |DONE      |Manifest: NOSIGNATURE
+		buzzier_bees-1.20.1-6.0.1.b7vOFSIp.jar            |Buzzier Bees                  |buzzier_bees                  |6.0.1               |DONE      |Manifest: NOSIGNATURE
+		azurelib-neo-1.20.1-3.2.11.jar                    |AzureLib                      |azurelib                      |3.2.11              |DONE      |Manifest: NOSIGNATURE
+		watut-forge-1.20.1-1.2.3.jar                      |What Are They Up To           |watut                         |1.20.1-1.2.3        |DONE      |Manifest: NOSIGNATURE
+		bakeries-1.20.1-forge-1.3.6.ZugnklTp.jar          |Bakeries                      |bakeries                      |1.20.1-forge-1.3.6  |DONE      |Manifest: NOSIGNATURE
+		fabric-transitive-access-wideners-v1-4.3.2+1880499|Fabric Transitive Access Widen|fabric_transitive_access_widen|4.3.2+1880499877    |DONE      |Manifest: NOSIGNATURE
+		nyfsspiders-Forge-1.20.1-3.0.2.jar                |Nyf's Spiders                 |nyfsspiders                   |3.0.2               |DONE      |Manifest: NOSIGNATURE
+		gazebo-forge-2.2.0+1.20.1.XIpMGI6r.jar            |Gazebos (RPG Series)          |gazebo                        |2.2.0               |DONE      |Manifest: NOSIGNATURE
+		simplyswords-forge-neoforge-1.70.2-1.20.1.jar     |Simply Swords                 |simplyswords                  |1.70.2-1.20.1       |DONE      |Manifest: NOSIGNATURE
+		EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar  |EnchantmentDescriptions       |enchdesc                      |17.1.21             |DONE      |Manifest: eb:c4:b1:67:8b:f9:0c:db:dc:4f:01:b1:8e:61:64:39:4c:10:85:0b:a6:c4:c7:48:f0:fa:95:f2:cb:08:3a:e5
+		moonlight-1.20-2.16.39-forge.twkfQtEc.jar         |Moonlight Library             |moonlight                     |1.20-2.16.39        |DONE      |Manifest: NOSIGNATURE
+		labels-1.20-2.0.0.x6r7yhfi.jar                    |Labels                        |labels                        |1.20-2.0.0          |DONE      |Manifest: NOSIGNATURE
+		endermanoverhaul-forge-1.20.1-1.0.4.jar           |Enderman Overhaul             |endermanoverhaul              |1.0.4               |DONE      |Manifest: NOSIGNATURE
+		kaleidoscope_nether-1.1.8-forge+mc1.20.1.O4YuhMsI.|Kaleidoscope Nether           |kaleidoscope_nether           |1.1.8-forge+mc1.20.1|DONE      |Manifest: NOSIGNATURE
+		raid_aftermath-forge-1.0.1-mc1.20.1.jar           |Raid Aftermath                |raid_aftermath                |1.0.1+mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		nightlights-1.20.1-1.1.jar                        |Night Lights                  |nightlights                   |1.1                 |DONE      |Manifest: NOSIGNATURE
+		fabric-blockrenderlayer-v1-1.1.42+1d0da21e77.jar  |Fabric BlockRenderLayer Regist|fabric_blockrenderlayer_v1    |1.1.42+1d0da21e77   |DONE      |Manifest: NOSIGNATURE
+		mixinsquared-forge-0.1.1.jar                      |MixinSquared                  |mixinsquared                  |0.1.1               |DONE      |Manifest: NOSIGNATURE
+		snowyspirit-1.20-3.0.12.UiFDlI7w.jar              |Snowy Spirit                  |snowyspirit                   |1.20-3.0.12         |DONE      |Manifest: NOSIGNATURE
+		villagertradingplus-forge-mc1.20.1-1.1.1.DhOXUfnP.|VillagersTradingPlus          |villagertradingplus           |1.1.1+mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		villagersplus-forge-mc1.20.1-4.1.1.oHGMwNDR.jar   |VillagersPlus                 |villagersplus                 |4.1.1+mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		worthwhilewanderingtrader-forge-1.20.1-1.0.0.jar  |Worthwhile Wandering Trader   |worthwhilewanderingtrader     |1.0.0               |DONE      |Manifest: NOSIGNATURE
+		Iceberg-1.20.1-forge-1.1.25.jar                   |Iceberg                       |iceberg                       |1.1.25              |DONE      |Manifest: NOSIGNATURE
+		ranged_weapon_api-forge-2.3.4+1.20.1.AqaIIO6D.jar |RangedWeaponAPI               |ranged_weapon_api             |2.3.4+1.20.1        |DONE      |Manifest: NOSIGNATURE
+		archers-forge-3.1.4+1.20.1.QgooUXAJ.jar           |Archers (RPG Series)          |archers                       |3.1.4               |DONE      |Manifest: NOSIGNATURE
+		armory-forge-1.5.3+1.20.1.PJvJUdGw.jar            |Armory (RPG Series)           |armory_rpgs                   |1.5.3               |DONE      |Manifest: NOSIGNATURE
+		mrpgc_skill_tree-forge-1.3.0+1.20.1.jar           |More RPG Classes - Skill Tree |mrpgc_skill_tree              |1.3.0               |DONE      |Manifest: NOSIGNATURE
+		relics-forge-1.4.0+1.20.1.BDQucwF0.jar            |Relics (RPG Series)           |relics_rpgs                   |1.4.0               |DONE      |Manifest: NOSIGNATURE
+		more_relics-forge-1.3.1+1.20.1.jar                |More Relics                   |more_relics                   |1.3.1               |DONE      |Manifest: NOSIGNATURE
+		jewelry-forge-2.4.0+1.20.1.sNJAIjUm.jar           |Jewelry (RPG Series)          |jewelry                       |2.4.0               |DONE      |Manifest: NOSIGNATURE
+		arsenal-forge-1.5.1+1.20.1.LiP9Q3KV.jar           |Arsenal (RPG Series)          |arsenal                       |1.5.1               |DONE      |Manifest: NOSIGNATURE
+		additional_rpg_jewelry-forge-2.3.1+1.20.1.jar     |Additional Jewelry            |additional_rpg_jewelry        |2.3.1               |DONE      |Manifest: NOSIGNATURE
+		zombie_sieges-forge-1.0.1-mc1.20.1.jar            |Zombie Sieges                 |zombie_sieges                 |1.0.1+mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		potleaves-forge-1.20.1-1.0.6.jar                  |Pot Leaves                    |potleaves                     |1.0.6               |DONE      |Manifest: NOSIGNATURE
+		legendarymonsters-2.2.4 MC 1.20.1.jar             |LegendaryMonsters             |legendary_monsters            |1.20.1              |DONE      |Manifest: NOSIGNATURE
+		fabric-biome-api-v1-13.0.14+dc36698e77.jar        |Fabric Biome API (v1)         |fabric_biome_api_v1           |13.0.14+dc36698e77  |DONE      |Manifest: NOSIGNATURE
+		coroutil-forge-1.20.1-1.3.7.jar                   |CoroUtil                      |coroutil                      |1.20.1-1.3.7        |DONE      |Manifest: NOSIGNATURE
+		structure_pool_api-forge-1.2.1+1.20.1.LrYZi08Q.jar|Structure Pool API            |structure_pool_api            |1.2.1+1.20.1        |DONE      |Manifest: NOSIGNATURE
+		MoogsVoyagerStructures-universal-1.20-5.1.3.jar   |MoogsVoyagerStructures        |mvs                           |5.1.3               |DONE      |Manifest: NOSIGNATURE
+		creeperoverhaul-3.0.2-forge.jar                   |Creeper Overhaul              |creeperoverhaul               |3.0.2               |DONE      |Manifest: NOSIGNATURE
+		ferritecore-6.0.1-forge.uXXizFIs.jar              |Ferrite Core                  |ferritecore                   |6.0.1               |DONE      |Manifest: 41:ce:50:66:d1:a0:05:ce:a1:0e:02:85:9b:46:64:e0:bf:2e:cf:60:30:9a:fe:0c:27:e0:63:66:9a:84:ce:8a
+		dynamic-lighting-1.0.jar                          |Dynamic Lighting              |mr_dynamic_lighting           |1.0                 |DONE      |Manifest: NOSIGNATURE
+		yet_another_config_lib_v3-3.6.6+1.20.1-forge.1eAoo|YetAnotherConfigLib           |yet_another_config_lib_v3     |3.6.6+1.20.1-forge  |DONE      |Manifest: NOSIGNATURE
+		new_tenants-forge-1.0.0-mc1.20.1.jar              |New Tenants                   |new_tenants                   |1.0.0+mc1.20.1      |DONE      |Manifest: NOSIGNATURE
+		kaleidoscopecookery-1.7.0-forge+mc1.20.1.v17FatAc.|Kaleidoscope Cookery          |kaleidoscope_cookery          |1.7.0-forge+mc1.20.1|DONE      |Manifest: NOSIGNATURE
+		kaleidoscope_contraption-1.0.4-HOTFIX.JCCAvv9N.jar|Kaleidoscope Contraption      |kaleidoscope_contraption      |1.0.4-HOTFIX        |DONE      |Manifest: NOSIGNATURE
+		kaleidoscope_chinesefood-1.2.0-1.20.1-all.cuIIkdlx|Kaleidoscope ChineseFood      |kaleidoscope_chinesefood      |1.2.0-1.20.1        |DONE      |Manifest: NOSIGNATURE
+		kaleidoscope_world_liquor-1.2.0-forge+mc1.20.1-all|Kaleidoscope World Liquor     |kaleidoscope_world_liquor     |1.2.0-forge+mc1.20.1|DONE      |Manifest: NOSIGNATURE
+		packetfixer-3.3.2-1.18-1.20.4-merged.jar          |PacketFixer                   |packetfixer                   |3.3.2               |DONE      |Manifest: NOSIGNATURE
+		chisels-and-bits-forge-20.1.20.jar                |chisels-and-bits              |chiselsandbits                |20.1.20             |DONE      |Manifest: NOSIGNATURE
+		fabric-data-generation-api-v1-12.3.7+369cb3a477.ja|Fabric Data Generation API (v1|fabric_data_generation_api_v1 |12.3.7+369cb3a477   |DONE      |Manifest: NOSIGNATURE
+		fabric-events-interaction-v0-0.6.5+0f26153f77.jar |Fabric Events Interaction (v0)|fabric_events_interaction_v0  |0.6.5+0f26153f77    |DONE      |Manifest: NOSIGNATURE
+		createaddition-1.20.1-1.3.3.jar                   |Create Crafts & Additions     |createaddition                |1.20.1-1.3.3        |DONE      |Manifest: NOSIGNATURE
+		copperoverthrow-1.1.2-forge-1.20.1.jar            |Copper Overthrow              |copperoverthrow               |1.1.2               |DONE      |Manifest: NOSIGNATURE
+	Crash Report UUID: 42600fcd-21fb-4c79-bf1c-25ed794597b0
+	FML: 47.4
+	Forge: net.minecraftforge:47.4.29
+	Kiwi Modules: 
+		kiwi:contributors
+		kiwi:data
+		snowrealmagic:core
